@@ -27718,5 +27718,49 @@
     "result": "hit"
    }
   }
+ },
+ {
+  "id": 401864547,
+  "league": "ncaaf",
+  "start": "2026-11-29T04:00+00:00",
+  "home": "Hawai'i",
+  "away": "Sacramento State",
+  "hp": 16.0,
+  "ap": 13.0,
+  "spread": -13.5,
+  "total": 39.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.8214,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.1786,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -13.5,
+    "p": 0.4946,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 13.5,
+    "p": 0.5053,
+    "result": "hit"
+   },
+   "over": {
+    "line": 39.5,
+    "p": 0.4815,
+    "result": "miss"
+   },
+   "under": {
+    "line": 39.5,
+    "p": 0.5184,
+    "result": "hit"
+   }
+  }
  }
 ]
