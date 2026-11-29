@@ -26090,5 +26090,1105 @@
     "result": "hit"
    }
   }
+ },
+ {
+  "id": 401856875,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "Colorado",
+  "away": "UCF",
+  "hp": 47.0,
+  "ap": 28.0,
+  "spread": -2.5,
+  "total": 47.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5642,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4358,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -2.5,
+    "p": 0.5003,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 2.5,
+    "p": 0.4997,
+    "result": "miss"
+   },
+   "over": {
+    "line": 47.5,
+    "p": 0.4812,
+    "result": "hit"
+   },
+   "under": {
+    "line": 47.5,
+    "p": 0.5189,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401856878,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "Iowa State",
+  "away": "Kansas State",
+  "hp": 38.0,
+  "ap": 20.0,
+  "spread": -4.0,
+  "total": 52.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.6092,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.3908,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -4.0,
+    "p": 0.5003,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 4.0,
+    "p": 0.4997,
+    "result": "miss"
+   },
+   "over": {
+    "line": 52.5,
+    "p": 0.4848,
+    "result": "hit"
+   },
+   "under": {
+    "line": 52.5,
+    "p": 0.5152,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401862841,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "Rice",
+  "away": "Army",
+  "hp": 17.0,
+  "ap": 35.0,
+  "spread": 4.5,
+  "total": 46.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3791,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6209,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 4.5,
+    "p": 0.5014,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -4.5,
+    "p": 0.4985,
+    "result": "hit"
+   },
+   "over": {
+    "line": 46.5,
+    "p": 0.4847,
+    "result": "hit"
+   },
+   "under": {
+    "line": 46.5,
+    "p": 0.5153,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401869947,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "James Madison",
+  "away": "Coastal Carolina",
+  "hp": 66.0,
+  "ap": 10.0,
+  "spread": -17.5,
+  "total": 54.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.887,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.113,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -17.5,
+    "p": 0.5016,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 17.5,
+    "p": 0.4984,
+    "result": "miss"
+   },
+   "over": {
+    "line": 54.5,
+    "p": 0.4849,
+    "result": "hit"
+   },
+   "under": {
+    "line": 54.5,
+    "p": 0.5151,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401869959,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "Georgia State",
+  "away": "Louisiana",
+  "hp": 38.0,
+  "ap": 40.0,
+  "spread": 4.5,
+  "total": 55.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3815,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6185,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 4.5,
+    "p": 0.5041,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": -4.5,
+    "p": 0.4959,
+    "result": "miss"
+   },
+   "over": {
+    "line": 55.5,
+    "p": 0.495,
+    "result": "hit"
+   },
+   "under": {
+    "line": 55.5,
+    "p": 0.505,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401871063,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "Missouri State",
+  "away": "Liberty",
+  "hp": 29.0,
+  "ap": 52.0,
+  "spread": 18.5,
+  "total": 52.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.1121,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.8879,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 18.5,
+    "p": 0.4932,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -18.5,
+    "p": 0.5068,
+    "result": "hit"
+   },
+   "over": {
+    "line": 52.5,
+    "p": 0.4994,
+    "result": "hit"
+   },
+   "under": {
+    "line": 52.5,
+    "p": 0.5006,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401871082,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "Florida International",
+  "away": "Sam Houston",
+  "hp": 28.0,
+  "ap": 16.0,
+  "spread": -11.5,
+  "total": 41.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.7794,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.2206,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -11.5,
+    "p": 0.4915,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 11.5,
+    "p": 0.5085,
+    "result": "miss"
+   },
+   "over": {
+    "line": 41.5,
+    "p": 0.4787,
+    "result": "hit"
+   },
+   "under": {
+    "line": 41.5,
+    "p": 0.5213,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401871083,
+  "league": "ncaaf",
+  "start": "2026-11-28T19:00+00:00",
+  "home": "Middle Tennessee",
+  "away": "New Mexico State",
+  "hp": 49.0,
+  "ap": 35.0,
+  "spread": -3.0,
+  "total": 51.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5807,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4193,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -3.0,
+    "p": 0.5027,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 3.0,
+    "p": 0.4973,
+    "result": "miss"
+   },
+   "over": {
+    "line": 51.5,
+    "p": 0.4808,
+    "result": "hit"
+   },
+   "under": {
+    "line": 51.5,
+    "p": 0.5192,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401856764,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:00+00:00",
+  "home": "Clemson",
+  "away": "South Carolina",
+  "hp": 21.0,
+  "ap": 17.0,
+  "spread": 6.5,
+  "total": 42.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3295,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6705,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": 6.5,
+    "p": 0.498,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": -6.5,
+    "p": 0.502,
+    "result": "miss"
+   },
+   "over": {
+    "line": 42.5,
+    "p": 0.4855,
+    "result": "miss"
+   },
+   "under": {
+    "line": 42.5,
+    "p": 0.5145,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401858317,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:00+00:00",
+  "home": "Virginia Tech",
+  "away": "Virginia",
+  "hp": 13.0,
+  "ap": 37.0,
+  "spread": -3.0,
+  "total": 50.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5803,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4197,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": -3.0,
+    "p": 0.4978,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 3.0,
+    "p": 0.5022,
+    "result": "hit"
+   },
+   "over": {
+    "line": 50.5,
+    "p": 0.4785,
+    "result": "miss"
+   },
+   "under": {
+    "line": 50.5,
+    "p": 0.5215,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401869939,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:00+00:00",
+  "home": "Arkansas State",
+  "away": "Troy",
+  "hp": 21.0,
+  "ap": 7.0,
+  "spread": -3.5,
+  "total": 46.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5908,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4092,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -3.5,
+    "p": 0.496,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 3.5,
+    "p": 0.504,
+    "result": "miss"
+   },
+   "over": {
+    "line": 46.5,
+    "p": 0.4817,
+    "result": "miss"
+   },
+   "under": {
+    "line": 46.5,
+    "p": 0.5183,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401856760,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "Georgia",
+  "away": "Georgia Tech",
+  "hp": 63.0,
+  "ap": 0.0,
+  "spread": -35.5,
+  "total": 55.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.9884,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.0116,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -35.5,
+    "p": 0.5038,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 35.5,
+    "p": 0.4963,
+    "result": "miss"
+   },
+   "over": {
+    "line": 55.5,
+    "p": 0.4956,
+    "result": "hit"
+   },
+   "under": {
+    "line": 55.5,
+    "p": 0.5044,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401856876,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "BYU",
+  "away": "Cincinnati",
+  "hp": 42.0,
+  "ap": 10.0,
+  "spread": -16.5,
+  "total": 55.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.8697,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.1303,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -16.5,
+    "p": 0.5006,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 16.5,
+    "p": 0.4994,
+    "result": "miss"
+   },
+   "over": {
+    "line": 55.5,
+    "p": 0.4956,
+    "result": "miss"
+   },
+   "under": {
+    "line": 55.5,
+    "p": 0.5043,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401858312,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "Wake Forest",
+  "away": "Duke",
+  "hp": 31.0,
+  "ap": 7.0,
+  "spread": -14.5,
+  "total": 55.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.8371,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.1629,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -14.5,
+    "p": 0.503,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 14.5,
+    "p": 0.497,
+    "result": "miss"
+   },
+   "over": {
+    "line": 55.5,
+    "p": 0.4959,
+    "result": "miss"
+   },
+   "under": {
+    "line": 55.5,
+    "p": 0.5041,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401858316,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "Stanford",
+  "away": "SMU",
+  "hp": 35.0,
+  "ap": 34.0,
+  "spread": 7.5,
+  "total": 60.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.306,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.694,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": 7.5,
+    "p": 0.4976,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": -7.5,
+    "p": 0.5023,
+    "result": "miss"
+   },
+   "over": {
+    "line": 60.5,
+    "p": 0.4919,
+    "result": "hit"
+   },
+   "under": {
+    "line": 60.5,
+    "p": 0.5081,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401858539,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "Maryland",
+  "away": "Penn State",
+  "hp": 26.0,
+  "ap": 27.0,
+  "spread": 7.5,
+  "total": 48.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3104,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6896,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 7.5,
+    "p": 0.5048,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": -7.5,
+    "p": 0.4953,
+    "result": "miss"
+   },
+   "over": {
+    "line": 48.5,
+    "p": 0.4857,
+    "result": "hit"
+   },
+   "under": {
+    "line": 48.5,
+    "p": 0.5143,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401858543,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "UCLA",
+  "away": "USC",
+  "hp": 10.0,
+  "ap": 45.0,
+  "spread": 4.5,
+  "total": 46.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3807,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6193,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 4.5,
+    "p": 0.5027,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -4.5,
+    "p": 0.4974,
+    "result": "hit"
+   },
+   "over": {
+    "line": 46.5,
+    "p": 0.4846,
+    "result": "hit"
+   },
+   "under": {
+    "line": 46.5,
+    "p": 0.5154,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401862839,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "South Florida",
+  "away": "Tulane",
+  "hp": 34.0,
+  "ap": 24.0,
+  "spread": -6.5,
+  "total": 44.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.675,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.325,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -6.5,
+    "p": 0.4985,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 6.5,
+    "p": 0.5014,
+    "result": "miss"
+   },
+   "over": {
+    "line": 44.5,
+    "p": 0.4739,
+    "result": "hit"
+   },
+   "under": {
+    "line": 44.5,
+    "p": 0.5261,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401864550,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "Northern Illinois",
+  "away": "UTEP",
+  "hp": 31.0,
+  "ap": 24.0,
+  "spread": -4.5,
+  "total": 50.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.6128,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.3872,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -4.5,
+    "p": 0.4964,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 4.5,
+    "p": 0.5037,
+    "result": "miss"
+   },
+   "over": {
+    "line": 50.5,
+    "p": 0.4824,
+    "result": "hit"
+   },
+   "under": {
+    "line": 50.5,
+    "p": 0.5175,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401866475,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "Bowling Green",
+  "away": "Massachusetts",
+  "hp": 13.0,
+  "ap": 16.0,
+  "spread": -3.0,
+  "total": 41.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5781,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4219,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": -3.0,
+    "p": 0.5002,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 3.0,
+    "p": 0.4998,
+    "result": "hit"
+   },
+   "over": {
+    "line": 41.5,
+    "p": 0.4806,
+    "result": "miss"
+   },
+   "under": {
+    "line": 41.5,
+    "p": 0.5194,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401871062,
+  "league": "ncaaf",
+  "start": "2026-11-28T20:30+00:00",
+  "home": "Delaware",
+  "away": "Jacksonville State",
+  "hp": 14.0,
+  "ap": 28.0,
+  "spread": -2.5,
+  "total": 57.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5697,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4303,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": -2.5,
+    "p": 0.5072,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 2.5,
+    "p": 0.4928,
+    "result": "hit"
+   },
+   "over": {
+    "line": 57.5,
+    "p": 0.4908,
+    "result": "miss"
+   },
+   "under": {
+    "line": 57.5,
+    "p": 0.5092,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401862843,
+  "league": "ncaaf",
+  "start": "2026-11-28T21:00+00:00",
+  "home": "North Texas",
+  "away": "UAB",
+  "hp": 23.0,
+  "ap": 8.0,
+  "spread": -2.5,
+  "total": 44.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5668,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4332,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -2.5,
+    "p": 0.505,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 2.5,
+    "p": 0.495,
+    "result": "miss"
+   },
+   "over": {
+    "line": 44.5,
+    "p": 0.4799,
+    "result": "miss"
+   },
+   "under": {
+    "line": 44.5,
+    "p": 0.5201,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401856763,
+  "league": "ncaaf",
+  "start": "2026-11-28T21:15+00:00",
+  "home": "Missouri",
+  "away": "Oklahoma",
+  "hp": 31.0,
+  "ap": 34.0,
+  "spread": -1.5,
+  "total": 41.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5348,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4652,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": -1.5,
+    "p": 0.4946,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 1.5,
+    "p": 0.5053,
+    "result": "hit"
+   },
+   "over": {
+    "line": 41.5,
+    "p": 0.4738,
+    "result": "hit"
+   },
+   "under": {
+    "line": 41.5,
+    "p": 0.5262,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401858542,
+  "league": "ncaaf",
+  "start": "2026-11-28T21:15+00:00",
+  "home": "Rutgers",
+  "away": "Michigan State",
+  "hp": 21.0,
+  "ap": 25.0,
+  "spread": 2.5,
+  "total": 45.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.4337,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.5663,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 2.5,
+    "p": 0.4983,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -2.5,
+    "p": 0.5017,
+    "result": "hit"
+   },
+   "over": {
+    "line": 45.5,
+    "p": 0.4858,
+    "result": "hit"
+   },
+   "under": {
+    "line": 45.5,
+    "p": 0.5142,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401860926,
+  "league": "ncaaf",
+  "start": "2026-11-28T23:00+00:00",
+  "home": "Colorado State",
+  "away": "Boise State",
+  "hp": 28.0,
+  "ap": 49.0,
+  "spread": 21.5,
+  "total": 77.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.0706,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.9294,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 21.5,
+    "p": 0.4886,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": -21.5,
+    "p": 0.5114,
+    "result": "miss"
+   },
+   "over": {
+    "line": 77.5,
+    "p": 0.4959,
+    "result": "miss"
+   },
+   "under": {
+    "line": 77.5,
+    "p": 0.5041,
+    "result": "hit"
+   }
+  }
  }
 ]
