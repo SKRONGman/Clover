@@ -27982,5 +27982,93 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401858318,
+  "league": "ncaaf",
+  "start": "2026-12-05T17:00+00:00",
+  "home": "Miami",
+  "away": "Wake Forest",
+  "hp": 31.0,
+  "ap": 34.0,
+  "spread": -3.0,
+  "total": 58.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5802,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4198,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": -3.0,
+    "p": 0.5013,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 3.0,
+    "p": 0.4987,
+    "result": "hit"
+   },
+   "over": {
+    "line": 58.5,
+    "p": 0.4896,
+    "result": "hit"
+   },
+   "under": {
+    "line": 58.5,
+    "p": 0.5104,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401869536,
+  "league": "ncaaf",
+  "start": "2026-12-05T17:00+00:00",
+  "home": "Buffalo",
+  "away": "Toledo",
+  "hp": 16.0,
+  "ap": 17.0,
+  "spread": 7.5,
+  "total": 49.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3084,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6916,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 7.5,
+    "p": 0.4997,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": -7.5,
+    "p": 0.5003,
+    "result": "miss"
+   },
+   "over": {
+    "line": 49.5,
+    "p": 0.4864,
+    "result": "miss"
+   },
+   "under": {
+    "line": 49.5,
+    "p": 0.5137,
+    "result": "hit"
+   }
+  }
  }
 ]
