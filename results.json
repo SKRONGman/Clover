@@ -28114,5 +28114,93 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401869532,
+  "league": "ncaaf",
+  "start": "2026-12-06T01:00+00:00",
+  "home": "UTSA",
+  "away": "North Texas",
+  "hp": 39.0,
+  "ap": 38.0,
+  "spread": -4.5,
+  "total": 58.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.6177,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.3823,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -4.5,
+    "p": 0.4986,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 4.5,
+    "p": 0.5013,
+    "result": "hit"
+   },
+   "over": {
+    "line": 58.5,
+    "p": 0.4885,
+    "result": "hit"
+   },
+   "under": {
+    "line": 58.5,
+    "p": 0.5115,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401869534,
+  "league": "ncaaf",
+  "start": "2026-12-06T01:00+00:00",
+  "home": "Indiana",
+  "away": "UCLA",
+  "hp": 31.0,
+  "ap": 21.0,
+  "spread": -14.0,
+  "total": 40.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.8276,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.1724,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -14.0,
+    "p": 0.4891,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 14.0,
+    "p": 0.5109,
+    "result": "hit"
+   },
+   "over": {
+    "line": 40.5,
+    "p": 0.4731,
+    "result": "hit"
+   },
+   "under": {
+    "line": 40.5,
+    "p": 0.5269,
+    "result": "miss"
+   }
+  }
  }
 ]
