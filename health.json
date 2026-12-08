@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-07T07:47:33+00:00",
+ "updated": "2026-12-08T04:00:25+00:00",
  "cfbd": {
   "month": "2026-12",
-  "calls_counted": 72,
+  "calls_counted": 75,
   "counting_since": "2026-12-01T05:33+00:00",
-  "calls_this_run": 2,
-  "left": 4938,
+  "calls_this_run": 3,
+  "left": 4936,
   "left_source": "reported by CFBD",
-  "left_asof": "2026-12-07T04:02+00:00",
+  "left_asof": "2026-12-08T04:00+00:00",
   "limit": 5000,
   "last_error": null
  },
  "odds": {
-  "left": 19816,
-  "left_asof": "2026-12-07T07:47+00:00",
+  "left": 19812,
+  "left_asof": "2026-12-08T04:00+00:00",
   "last_error": null
  },
  "bets": {
-  "at": "2026-12-07T07:47:33.034650+00:00",
+  "at": "2026-12-08T04:00:25.297451+00:00",
   "open": 34,
-  "closed": 1,
+  "closed": 0,
   "graded": 0,
   "settled": 0,
   "error": null
