@@ -308,10 +308,11 @@ def pull_team_art(season):
     return out
 
 
-def pull_rankings(season, weeks):
+def pull_rankings(season, weeks, poll="ap"):
     """AP Top 25 rank per team, by week: {week: {school: rank}}. One call per
     week asked for. A published poll never changes, so refresh.py only asks for
-    weeks it doesn't already have (and re-asks everything on the weekly full run)."""
+    weeks it doesn't already have (and re-asks everything on the weekly full run).
+    poll="playoff" reads the playoff committee's ranking instead (playoff.py)."""
     out = {}
     for wk in weeks:
         try:
@@ -325,7 +326,7 @@ def pull_rankings(season, weeks):
         ranks = {}
         for entry in rows:
             polls = pick(entry, "polls", default=[]) or []
-            ap = next((p for p in polls if "ap" in (p.get("poll") or "").lower()), None)
+            ap = next((p for p in polls if poll in (p.get("poll") or "").lower()), None)
             if not ap:
                 continue
             for r in pick(ap, "ranks", default=[]) or []:

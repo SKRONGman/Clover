@@ -41,6 +41,7 @@ class Feeds:
     def __init__(self, prev, cfbd_mode="ok", odds_mode="ok"):
         self.prev, self.cfbd_mode, self.odds_mode, self.calls, self.flaked = prev, cfbd_mode, odds_mode, [], 0
         self.bowls, self.asked = [], []        # postseason games CFBD holds; (path, seasonType, week) per call
+        self.cfp = []                          # the playoff committee's ranking, best first
 
     def __call__(self, url, headers=None, params=None, timeout=None):
         params = params or {}
@@ -63,12 +64,14 @@ class Feeds:
         if path == "/games":
             return Resp(200, [{"id": g["id"], "week": g["week"], "startDate": g["start"], "homeTeam": g["home"],
                                "awayTeam": g["away"], "homeClassification": "fbs", "awayClassification": "fbs",
-                               "completed": False, "neutralSite": False, "startTimeTBD": g["home"] == "Texas"} for g in col])
+                               "completed": False, "neutralSite": g.get("neutral", False), "startTimeTBD": g["home"] == "Texas"} for g in col])
         if path == "/lines":
             return Resp(200, [{"id": g["id"], "lines": [{"provider": "DraftKings", "spread": g["spread"] - 1,
                                                           "overUnder": g["total"]}]} for g in col])
         if path == "/rankings":
-            return Resp(200, [{"polls": [{"poll": "AP Top 25", "ranks": [{"school": "Texas", "rank": 3}]}]}])
+            return Resp(200, [{"polls": [{"poll": "AP Top 25", "ranks": [{"school": "Texas", "rank": 3}]},
+                                         {"poll": "Playoff Committee Rankings",
+                                          "ranks": [{"school": t, "rank": i + 1} for i, t in enumerate(self.cfp)]}]}])
         if path == "/teams":
             return Resp(200, [{"school": "Texas", "logos": ["https://a.espncdn.com/t.png"], "color": "#BF5700",
                                "conference": "SEC"}])
@@ -91,13 +94,13 @@ class Feeds:
         return Resp(200, [], left)
 
 
-def run(cfbd_mode="ok", odds_mode="ok", prev=None, full=False, bowls=None):
+def run(cfbd_mode="ok", odds_mode="ok", prev=None, full=False, bowls=None, cfp=()):
     """One write_upcoming() in an empty folder against the fake feeds."""
     for k in common.RUN:
         common.RUN[k] = 0 if k == "cfbd_calls" else None
     prev = prev or fixture.previous_file()
     feeds = Feeds(prev, cfbd_mode, odds_mode)
-    feeds.bowls = bowls or []
+    feeds.bowls, feeds.cfp = bowls or [], list(cfp)
     requests.get = feeds
     cfbd.RETRY_WAIT, cfbd.DOWN = 0, None
     odds.time.sleep = lambda s: None
@@ -145,6 +148,34 @@ def test_bowls_reach_the_board():
         R, feeds, H = run()
         assert not any(a[1] == "postseason" for a in feeds.asked), "out of season the postseason costs no call"
         assert len(by_league(R, "ncaaf")) == 5
+    finally:
+        cfbd.POST_MONTHS = months
+
+
+def test_playoff_teams_show_their_seed():
+    """2026-12-18: Boise State showed AP 21 beside a first-round game it entered as the 12 seed."""
+    sat = fixture.next_saturday(common.now_utc())
+    cfp = ["Georgia", "Utah", "Notre Dame", "Wake Forest", "Texas", "Tennessee", "Miami", "BYU",
+           "Indiana", "Texas Tech", "Iowa", "USC"]                       # USC is ranked 12 and not in the field
+    pairs = [("BYU", "Indiana"), ("Tennessee", "Iowa"), ("Texas", "Boise State"), ("Miami", "Texas Tech")]
+    first = [dict(fixture.game(3000 + i, "ncaaf", h, a, -3.0, 50.0, sat), week=1) for i, (h, a) in enumerate(pairs)]
+    bowl = dict(fixture.game(3009, "ncaaf", "Florida Atlantic", "UConn", 1.5, 60.0, sat), week=1)   # a bowl on a home field
+    months, cfbd.POST_MONTHS = cfbd.POST_MONTHS, range(1, 13)
+    try:
+        prev = fixture.previous_file()
+        prev.update(rankings={"15": {"Boise State": 21, "Texas": 5}}, rankings_season=refresh.SEASON)
+        R, feeds, H = run(prev=prev, bowls=first + [bowl], cfp=cfp)
+        seen = {g["id"]: (g["away_rank"], g["home_rank"]) for g in R["upcoming"] if g.get("post")}
+        assert seen == {3000: (9, 8), 3001: (11, 6), 3002: (12, 5), 3003: (10, 7), 3009: (None, None)}, seen
+        assert R["cfp"]["seeds"]["Georgia"] == 1 and "USC" not in R["cfp"]["seeds"] and '"cfp"' not in open(common.OUT_JS).read()
+        semi = dict(fixture.game(3010, "ncaaf", "Georgia", "Boise State", -14.0, 50.0, sat, ), week=1, neutral=True)
+        R2, feeds2, H2 = run(prev=R, bowls=[semi], cfp=cfp)
+        g = next(g for g in R2["upcoming"] if g["id"] == 3010)
+        assert (g["home_rank"], g["away_rank"]) == (1, 12), "a later round reads the seeds kept on file"
+        assert not any(a[0] == "/rankings" and a[2] == 15 for a in feeds2.asked), "and costs no call"
+        R3, feeds3, H3 = run(prev=prev, bowls=first[:3] + [bowl], cfp=cfp)
+        assert "Texas" not in R3["cfp"]["seeds"], "an unreadable first round is never guessed at"
+        assert next(g for g in R3["upcoming"] if g["id"] == 3002)["away_rank"] == 21, "the AP rank stays"
     finally:
         cfbd.POST_MONTHS = months
 

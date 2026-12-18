@@ -4,6 +4,14 @@ Continues `CHANGELOG-3.md` (which reached the 20 KB house rule). History only: t
 why behind a change. Rules and settled findings live in `DECISIONS.md`, dated
 rulings in `RULINGS.md`, screen rules in `DESIGN.md`, where things stand in `STATUS.md`.
 
+## 2026-12-18, later — playoff teams showed AP ranks, not seeds
+- **Symptom.** Danny, once the bowls were up: the playoff rankings look wrong. Checked against ESPN's rankings feed from the sandbox: the AP poll on file (week 15) is exact, but it is the wrong number for a playoff game. Indiana @ BYU showed 8 @ 10 (seeds 9 @ 8), Iowa @ Tennessee 11 @ 7 (11 @ 6), Boise State @ Texas 21 @ 5 (12 @ 5), Texas Tech @ Miami 9 @ 6 (10 @ 7).
+- **The fix (`playoff.py`, new).** `seeds_from()` reads the seeds off the committee's final ranking and the first-round slate (rule in `RULINGS.md` 5 of 2026-12-18); `rank()` stores them in `R["cfp"]` and overwrites `home_rank` / `away_rank` on any postseason game whose two teams both hold a seed. Run against the real slate with ESPN's committee list it returns ESPN's twelve seeds exactly. `pull_rankings` takes a `poll` argument; `cfp` joins `CARRY_KEYS` and `PAGE_SKIPS`.
+- **Why not neutral-site alone.** UConn @ Florida Atlantic is also a non-neutral postseason game (a bowl in the home team's stadium), so a host must also be in the committee's top 12.
+- **Cost.** One `/rankings` call a season; re-asked on the weekly full run, retried each run only while it comes back empty.
+- **Test.** `test_playoff_teams_show_their_seed`: the 2026 first round gives 9@8, 11@6, 12@5, 10@7; the home-field bowl is untouched; a later round reads the stored seeds with no call; three hosts instead of four yields no seeds.
+- **Not verified on real data from the sandbox:** that CFBD names the poll "Playoff Committee Rankings" (matched on "playoff"). The first refresh is the proof.
+
 ## 2026-12-18 — the bowls were never pulled
 - **Symptom.** Danny: "the app is not showing anything for the bowl games today." `ratings.js` held 19 games, all NFL. `health.json` was clean: CFBD answered, 2 calls a run, no error - it was answering the wrong question.
 - **The bug.** `pull_upcoming` asked `/games` and `/lines` for `seasonType="regular"` only. CFBD files bowls and the playoff under `"postseason"` (its spec lists regular, postseason, both, allstar, spring_regular, spring_postseason). Nothing ever asked for it, so this would have happened every December.

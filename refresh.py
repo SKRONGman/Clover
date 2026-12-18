@@ -32,6 +32,7 @@ import common
 import cfbd
 import nfl
 import odds
+import playoff        # playoff teams show their seed
 import bets           # row 7: the bet record (Supabase), GitHub side
 from common import OUT, OUT_JS, DAYS_AHEAD, RECENT_HOURS, atomic_write, parse_dt, now_utc
 from grading import SIX, leg_line, freeze_probs, grade_leg, record_results, scorecard   # noqa: F401 (tests + calibrate use these)
@@ -216,6 +217,7 @@ def write_upcoming(R, alt_lines=False, full=False):
         wk_ranks = rankings.get(str(last_poll if g.get("post") else g["week"]), {})
         g["home_rank"] = wk_ranks.get(g["home"])
         g["away_rank"] = wk_ranks.get(g["away"])
+    playoff.rank(R, up, last_poll, fresh["ncaaf"], full)     # a playoff team shows its seed instead
     R["upcoming"] = up
     R["nfl_diag"] = dict(nfl.NFL_DIAG, parsed=sum(1 for g in up if g.get("league") == "nfl"))
     stale = note_freshness(R, fresh, reasons, now)
@@ -256,12 +258,12 @@ def write_upcoming(R, alt_lines=False, full=False):
 
 
 # ratings.json keeps these for research; the page never reads them.
-PAGE_SKIPS = ("teams", "accuracy", "league", "rankings", "rankings_season")
+PAGE_SKIPS = ("teams", "accuracy", "league", "rankings", "rankings_season", "cfp")
 
 # What a full (weekly) run must carry over from the previous file. Before
 # 2026-09-20 a full run started from a blank record, which threw away the alt
 # lines and frozen percentages until the next Thursday pull.
-CARRY_KEYS = ("upcoming", "nfl", "asof", "lines_generated", "rankings", "rankings_season")
+CARRY_KEYS = ("upcoming", "nfl", "asof", "lines_generated", "rankings", "rankings_season", "cfp")
 
 
 def load_previous():
