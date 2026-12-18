@@ -205,13 +205,15 @@ def write_upcoming(R, alt_lines=False, full=False):
             ap += HFA_POINTS / 2
         g["proj_home"] = round(hp, 1)
         g["proj_away"] = round(ap, 1)
-    # AP Top 25 rank, per game's own week - feeds the Top 25 filter.
-    ncaaf_weeks = sorted({g["week"] for g in up if g["league"] == "ncaaf"})
+    # AP Top 25 rank, per game's own week - feeds the Top 25 filter. A bowl has
+    # no week of its own, so it reads the newest poll on file (no extra call).
+    ncaaf_weeks = sorted({g["week"] for g in up if g["league"] == "ncaaf" and not g.get("post")})
     rankings = rankings_for(R, ncaaf_weeks, fresh["ncaaf"], force=full)
+    last_poll = max((int(k) for k, v in rankings.items() if v), default=0)
     for g in up:
         if g["league"] != "ncaaf":
             continue
-        wk_ranks = rankings.get(str(g["week"]), {})
+        wk_ranks = rankings.get(str(last_poll if g.get("post") else g["week"]), {})
         g["home_rank"] = wk_ranks.get(g["home"])
         g["away_rank"] = wk_ranks.get(g["away"])
     R["upcoming"] = up

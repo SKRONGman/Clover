@@ -4,6 +4,16 @@ Continues `CHANGELOG-3.md` (which reached the 20 KB house rule). History only: t
 why behind a change. Rules and settled findings live in `DECISIONS.md`, dated
 rulings in `RULINGS.md`, screen rules in `DESIGN.md`, where things stand in `STATUS.md`.
 
+## 2026-12-18 — the bowls were never pulled
+- **Symptom.** Danny: "the app is not showing anything for the bowl games today." `ratings.js` held 19 games, all NFL. `health.json` was clean: CFBD answered, 2 calls a run, no error - it was answering the wrong question.
+- **The bug.** `pull_upcoming` asked `/games` and `/lines` for `seasonType="regular"` only. CFBD files bowls and the playoff under `"postseason"` (its spec lists regular, postseason, both, allstar, spring_regular, spring_postseason). Nothing ever asked for it, so this would have happened every December.
+- **The fix (`cfbd.py`).** `season_types(now)` returns both types in `POST_MONTHS` (December, January), one the rest of the year. `slate_rows()` is the old loop body, split out so both types share it; each game now carries `post`. Lines are fetched per (season type, week). A postseason `/games` 4xx is printed and skipped so it can never take the regular slate down with it; a dead key or used-up quota still raises `CFBDDown` as before.
+- **Ranks (`refresh.py`).** CFBD calls every postseason game week 1. Left alone, a bowl would have cost a call for the regular week-1 poll and shown those ranks. Postseason games are kept out of the poll weeks asked for and read the newest poll on file.
+- **Cost.** One more `/games` call and usually one more `/lines` call per run, December and January only. 4,874 calls were left on the day.
+- **Test.** `test_bowls_reach_the_board`: a bowl comes through with its postseason line, a sim table and the six chances; the newest poll is used; no postseason call is made out of season. The fake feed now answers by season type (it used to ignore it, which would have doubled every game in December).
+- **Not verified on real data from the sandbox** - feeds run on Actions only. The first refresh after the push is the proof.
+- **Housekeeping.** `STATUS.md` had passed 20 KB; its Components section moved to `COMPONENTS.md`, word for word.
+
 ## 2026-10-24 — the first mark was being spent on games no book had priced yet
 - **Found in a health check**, not from a symptom Danny hit: every one of the 14 games in `props_live.json` held `"props":[]` with `marks:["first"]`. The board had been empty all week and would have been empty for Sunday.
 - **The bug.** `due()` returned `"first"` for any game with an empty `marks` list, and `events()` looks **eight days** ahead. So the first-sight pull fired the moment a game appeared in `/events` - a week before kickoff, when DraftKings has posted no player props at all. It came back empty, `run()` stored `props: []`, and `g["marks"]` still took the mark. The one rule meant to guarantee every game at least one number was therefore always spent at the only moment it could not work. Watched live: the 2026-10-24 20:22 UTC run did it again to the whole Nov 1 slate, 8 games, ~48 credits, zero props - about 48 credits a week burned producing nothing.

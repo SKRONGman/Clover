@@ -40,6 +40,7 @@ class Feeds:
     """The fake internet. cfbd = 'ok' | 'quota' | 'flaky'; odds = 'ok' | 'down'."""
     def __init__(self, prev, cfbd_mode="ok", odds_mode="ok"):
         self.prev, self.cfbd_mode, self.odds_mode, self.calls, self.flaked = prev, cfbd_mode, odds_mode, [], 0
+        self.bowls, self.asked = [], []        # postseason games CFBD holds; (path, seasonType, week) per call
 
     def __call__(self, url, headers=None, params=None, timeout=None):
         params = params or {}
@@ -56,7 +57,9 @@ class Feeds:
         if self.cfbd_mode == "flaky" and self.flaked < 2:
             self.flaked += 1
             return Resp(503)
-        col = [g for g in self.prev["upcoming"] if g["league"] == "ncaaf"]
+        post = params.get("seasonType") == "postseason"
+        self.asked.append((path, params.get("seasonType"), params.get("week")))
+        col = self.bowls if post else [g for g in self.prev["upcoming"] if g["league"] == "ncaaf"]
         if path == "/games":
             return Resp(200, [{"id": g["id"], "week": g["week"], "startDate": g["start"], "homeTeam": g["home"],
                                "awayTeam": g["away"], "homeClassification": "fbs", "awayClassification": "fbs",
@@ -88,12 +91,13 @@ class Feeds:
         return Resp(200, [], left)
 
 
-def run(cfbd_mode="ok", odds_mode="ok", prev=None, full=False):
+def run(cfbd_mode="ok", odds_mode="ok", prev=None, full=False, bowls=None):
     """One write_upcoming() in an empty folder against the fake feeds."""
     for k in common.RUN:
         common.RUN[k] = 0 if k == "cfbd_calls" else None
     prev = prev or fixture.previous_file()
     feeds = Feeds(prev, cfbd_mode, odds_mode)
+    feeds.bowls = bowls or []
     requests.get = feeds
     cfbd.RETRY_WAIT, cfbd.DOWN = 0, None
     odds.time.sleep = lambda s: None
@@ -120,6 +124,29 @@ def test_healthy_run():
     assert H["odds"]["left"] == 19950
     page = open(common.OUT_JS).read()
     assert page.startswith("window.RATINGS = ") and '"rankings"' not in page and '"teams"' not in page
+
+
+def test_bowls_reach_the_board():
+    """2026-12-18: only seasonType=regular was asked for, so no bowl was ever pulled."""
+    sat = fixture.next_saturday(common.now_utc())
+    bowl = dict(fixture.game(2001, "ncaaf", "Texas", "Ohio State", -2.5, 51.5, sat), week=1)
+    months, cfbd.POST_MONTHS = cfbd.POST_MONTHS, range(1, 13)
+    try:
+        prev = fixture.previous_file()
+        prev.update(rankings={"15": {"Texas": 5}}, rankings_season=refresh.SEASON)
+        R, feeds, H = run(prev=prev, bowls=[bowl])
+        g = next(g for g in R["upcoming"] if g["id"] == 2001)
+        assert g["post"] is True and g["spread"] == -3.5 and g["sim"] and set(g["p"]) == set(refresh.SIX)
+        assert ("/lines", "postseason", 1) in feeds.asked, "a bowl's line comes from the postseason feed"
+        assert g["home_rank"] == 5, "a bowl reads the newest poll on file, not regular-season week 1"
+        assert ("/rankings", "regular", 1) not in feeds.asked, "postseason week 1 is not a poll week"
+        assert len(by_league(R, "ncaaf")) == 6 and not any(x["post"] for x in R["upcoming"] if x.get("id") != 2001 and x["league"] == "ncaaf")
+        cfbd.POST_MONTHS = ()
+        R, feeds, H = run()
+        assert not any(a[1] == "postseason" for a in feeds.asked), "out of season the postseason costs no call"
+        assert len(by_league(R, "ncaaf")) == 5
+    finally:
+        cfbd.POST_MONTHS = months
 
 
 def test_cfbd_down_does_not_stop_nfl():

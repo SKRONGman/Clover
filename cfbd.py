@@ -28,6 +28,10 @@ WEEKS = range(1, 16)
 # feed; DraftKings tracks it closest.
 BOOKS = ["DraftKings", "ESPN Bet", "Bovada"]
 
+# Bowls and the playoff are a second season type at CFBD ("postseason"). Asked
+# for only in the months they are played, so the rest of the year pays no call.
+POST_MONTHS = (12, 1)
+
 RETRIES = 3                    # tries per call, for timeouts and 5xx only
 RETRY_WAIT = 4                 # seconds, doubled each try
 INFO_EVERY_HOURS = 6           # how often to ask CFBD how many calls are left
@@ -193,45 +197,25 @@ def pull_upcoming(season):
     horizon = now.timestamp() + DAYS_AHEAD * 86400
     floor = now.timestamp() - RECENT_HOURS * 3600
     games = []
-    for g in get("/games", year=season, seasonType="regular", classification="fbs"):
-        hc = pick(g, "home_classification", "homeClassification")
-        ac = pick(g, "away_classification", "awayClassification")
-        if hc != "fbs" and ac != "fbs":
+    for stype in season_types(now):
+        try:
+            rows = get("/games", year=season, seasonType=stype, classification="fbs")
+        except requests.HTTPError as e:
+            if stype == "regular":
+                raise
+            print(f"  postseason games unavailable ({e.response.status_code})")
             continue
-        start = parse_dt(pick(g, "start_date", "startDate", default="") or "")
-        if start is None or start.timestamp() > horizon or start.timestamp() < floor:
-            continue
-        hp = pick(g, "home_points", "homePoints")
-        ap = pick(g, "away_points", "awayPoints")
-        done = bool(pick(g, "completed", default=False))
-        games.append({
-            "id": pick(g, "id"),
-            "league": "ncaaf",
-            "week": pick(g, "week", default=0),
-            "start": start.isoformat(timespec="minutes"),
-            "tbd": bool(pick(g, "start_time_tbd", "startTimeTBD", default=False)),   # kickoff not announced: start is CFBD's 04:00 UTC stand-in
-            "home": pick(g, "home_team", "homeTeam"),
-            "away": pick(g, "away_team", "awayTeam"),
-            "fcs": hc != "fbs" or ac != "fbs",   # FBS-vs-FCS (pure FCS-vs-FCS was never pulled)
-            "neutral": bool(pick(g, "neutral_site", "neutralSite", default=False)),
-            "status": status_for(start, now, done),
-            "hp": float(hp) if hp is not None else None,
-            "ap": float(ap) if ap is not None else None,
-            "spread": None,        # home-team spread, negative = home favored
-            "total": None,
-            "book": None,
-        })
+        games += slate_rows(rows, stype == "postseason", now, horizon, floor)
     if not games:
         return games
 
-    # Lines come per week; fetch each week we have games in.
-    weeks = sorted({g["week"] for g in games})
+    # Lines come per week of each season type; fetch each one we have games in.
     by_id = {g["id"]: g for g in games}
-    for wk in weeks:
+    for post, wk in sorted({(g["post"], g["week"]) for g in games}):
         try:
-            rows = get("/lines", year=season, seasonType="regular", week=wk)
+            rows = get("/lines", year=season, seasonType="postseason" if post else "regular", week=wk)
         except requests.HTTPError as e:
-            print(f"  lines for week {wk} unavailable ({e.response.status_code})")
+            print(f"  lines for {'postseason ' if post else ''}week {wk} unavailable ({e.response.status_code})")
             continue
         for row in rows:
             g = by_id.get(pick(row, "id"))
@@ -254,6 +238,49 @@ def pull_upcoming(season):
             g["total"] = float(ou) if ou is not None else None
             g["book"] = pick(chosen, "provider")
     games.sort(key=lambda g: g["start"])
+    return games
+
+
+def season_types(now):
+    """Which CFBD season types hold games right now. Before 2026-12-18 only
+    "regular" was ever asked for, so the bowls never reached the board."""
+    return ("regular", "postseason") if now.month in POST_MONTHS else ("regular",)
+
+
+def slate_rows(rows, post, now, horizon, floor):
+    """CFBD /games rows -> Clover's slate games, kept to the board's time window.
+    post marks a bowl or playoff game: its "week" is CFBD's postseason week (1),
+    not a week of the regular season."""
+    games = []
+    for g in rows:
+        hc = pick(g, "home_classification", "homeClassification")
+        ac = pick(g, "away_classification", "awayClassification")
+        if hc != "fbs" and ac != "fbs":
+            continue
+        start = parse_dt(pick(g, "start_date", "startDate", default="") or "")
+        if start is None or start.timestamp() > horizon or start.timestamp() < floor:
+            continue
+        hp = pick(g, "home_points", "homePoints")
+        ap = pick(g, "away_points", "awayPoints")
+        done = bool(pick(g, "completed", default=False))
+        games.append({
+            "id": pick(g, "id"),
+            "league": "ncaaf",
+            "week": pick(g, "week", default=0),
+            "post": post,
+            "start": start.isoformat(timespec="minutes"),
+            "tbd": bool(pick(g, "start_time_tbd", "startTimeTBD", default=False)),   # kickoff not announced: start is CFBD's 04:00 UTC stand-in
+            "home": pick(g, "home_team", "homeTeam"),
+            "away": pick(g, "away_team", "awayTeam"),
+            "fcs": hc != "fbs" or ac != "fbs",   # FBS-vs-FCS (pure FCS-vs-FCS was never pulled)
+            "neutral": bool(pick(g, "neutral_site", "neutralSite", default=False)),
+            "status": status_for(start, now, done),
+            "hp": float(hp) if hp is not None else None,
+            "ap": float(ap) if ap is not None else None,
+            "spread": None,        # home-team spread, negative = home favored
+            "total": None,
+            "book": None,
+        })
     return games
 
 
