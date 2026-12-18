@@ -1477,796 +1477,6 @@
  },
  "upcoming": [
   {
-   "id": "790af233087803c297861901ffa271d7",
-   "league": "nfl",
-   "week": 0,
-   "start": "2026-12-18T01:15+00:00",
-   "home": "Los Angeles Chargers",
-   "away": "San Francisco 49ers",
-   "home_short": "Chargers",
-   "away_short": "49ers",
-   "home_conf": "AFC",
-   "away_conf": "NFC",
-   "home_div": "AFC West",
-   "away_div": "NFC West",
-   "neutral": false,
-   "status": "upcoming",
-   "hp": null,
-   "ap": null,
-   "spread": 10.0,
-   "total": 50.5,
-   "book": "DraftKings",
-   "open": {
-    "spread": 13.5,
-    "total": 46.5
-   },
-   "p": {
-    "homeML": 0.1905,
-    "awayML": 0.8095,
-    "homeSp": 0.5005,
-    "awaySp": 0.4995,
-    "over": 0.4834,
-    "under": 0.5166
-   },
-   "alt": {
-    "book": "draftkings",
-    "asof": "2026-12-17T19:41+00:00",
-    "spreads": {
-     "home": [
-      [
-       -9.5,
-       1280
-      ],
-      [
-       -8.5,
-       1200
-      ],
-      [
-       -7.5,
-       1100
-      ],
-      [
-       -6.5,
-       900
-      ],
-      [
-       -5.5,
-       790
-      ],
-      [
-       -4.5,
-       720
-      ],
-      [
-       -3.5,
-       640
-      ],
-      [
-       -2.5,
-       476
-      ],
-      [
-       -1.5,
-       431
-      ],
-      [
-       1.5,
-       326
-      ],
-      [
-       2.5,
-       289
-      ],
-      [
-       3.5,
-       204
-      ],
-      [
-       4.5,
-       181
-      ],
-      [
-       5.5,
-       161
-      ],
-      [
-       6.5,
-       141
-      ],
-      [
-       7.5,
-       112
-      ],
-      [
-       8.5,
-       -101
-      ],
-      [
-       9.5,
-       -107
-      ],
-      [
-       10.0,
-       -112
-      ],
-      [
-       10.5,
-       -129
-      ],
-      [
-       11.5,
-       -144
-      ],
-      [
-       12.5,
-       -157
-      ],
-      [
-       13.5,
-       -175
-      ],
-      [
-       14.5,
-       -215
-      ],
-      [
-       15.5,
-       -235
-      ],
-      [
-       16.5,
-       -261
-      ],
-      [
-       17.5,
-       -311
-      ],
-      [
-       18.5,
-       -366
-      ],
-      [
-       19.5,
-       -401
-      ],
-      [
-       20.5,
-       -462
-      ],
-      [
-       21.5,
-       -582
-      ],
-      [
-       22.5,
-       -660
-      ],
-      [
-       23.5,
-       -750
-      ],
-      [
-       24.5,
-       -940
-      ],
-      [
-       25.5,
-       -1180
-      ],
-      [
-       26.5,
-       -1340
-      ],
-      [
-       27.5,
-       -1720
-      ],
-      [
-       28.5,
-       -2500
-      ],
-      [
-       29.5,
-       -3100
-      ],
-      [
-       30.5,
-       -4100
-      ],
-      [
-       31.5,
-       -7200
-      ],
-      [
-       32.5,
-       -10000
-      ],
-      [
-       33.5,
-       -10000
-      ]
-     ],
-     "away": [
-      [
-       -33.5,
-       1280
-      ],
-      [
-       -32.5,
-       1220
-      ],
-      [
-       -31.5,
-       1100
-      ],
-      [
-       -30.5,
-       970
-      ],
-      [
-       -29.5,
-       880
-      ],
-      [
-       -28.5,
-       820
-      ],
-      [
-       -27.5,
-       700
-      ],
-      [
-       -26.5,
-       620
-      ],
-      [
-       -25.5,
-       576
-      ],
-      [
-       -24.5,
-       504
-      ],
-      [
-       -23.5,
-       432
-      ],
-      [
-       -22.5,
-       394
-      ],
-      [
-       -21.5,
-       362
-      ],
-      [
-       -20.5,
-       304
-      ],
-      [
-       -19.5,
-       271
-      ],
-      [
-       -18.5,
-       251
-      ],
-      [
-       -17.5,
-       219
-      ],
-      [
-       -16.5,
-       188
-      ],
-      [
-       -15.5,
-       171
-      ],
-      [
-       -14.5,
-       158
-      ],
-      [
-       -13.5,
-       130
-      ],
-      [
-       -12.5,
-       117
-      ],
-      [
-       -11.5,
-       108
-      ],
-      [
-       -10.5,
-       -103
-      ],
-      [
-       -10.0,
-       -107
-      ],
-      [
-       -9.5,
-       -124
-      ],
-      [
-       -8.5,
-       -132
-      ],
-      [
-       -7.5,
-       -149
-      ],
-      [
-       -6.5,
-       -191
-      ],
-      [
-       -5.5,
-       -219
-      ],
-      [
-       -4.5,
-       -250
-      ],
-      [
-       -3.5,
-       -287
-      ],
-      [
-       -2.5,
-       -435
-      ],
-      [
-       -1.5,
-       -506
-      ],
-      [
-       1.5,
-       -740
-      ],
-      [
-       2.5,
-       -870
-      ],
-      [
-       3.5,
-       -1440
-      ],
-      [
-       4.5,
-       -1820
-      ],
-      [
-       5.5,
-       -2300
-      ],
-      [
-       6.5,
-       -3300
-      ],
-      [
-       7.5,
-       -7600
-      ],
-      [
-       8.5,
-       -10000
-      ],
-      [
-       9.5,
-       -10000
-      ]
-     ]
-    },
-    "totals": {
-     "over": [
-      [
-       28.5,
-       -10000
-      ],
-      [
-       29.5,
-       -10000
-      ],
-      [
-       30.5,
-       -4800
-      ],
-      [
-       31.5,
-       -3500
-      ],
-      [
-       32.5,
-       -2900
-      ],
-      [
-       33.5,
-       -1900
-      ],
-      [
-       34.5,
-       -1480
-      ],
-      [
-       35.5,
-       -1240
-      ],
-      [
-       36.5,
-       -990
-      ],
-      [
-       37.5,
-       -780
-      ],
-      [
-       38.5,
-       -680
-      ],
-      [
-       39.5,
-       -589
-      ],
-      [
-       40.5,
-       -488
-      ],
-      [
-       41.5,
-       -414
-      ],
-      [
-       42.5,
-       -371
-      ],
-      [
-       43.5,
-       -310
-      ],
-      [
-       44.5,
-       -261
-      ],
-      [
-       45.5,
-       -231
-      ],
-      [
-       46.5,
-       -208
-      ],
-      [
-       47.5,
-       -178
-      ],
-      [
-       48.5,
-       -156
-      ],
-      [
-       49.5,
-       -139
-      ],
-      [
-       50.5,
-       -114
-      ],
-      [
-       51.5,
-       -104
-      ],
-      [
-       52.5,
-       105
-      ],
-      [
-       53.5,
-       117
-      ],
-      [
-       54.5,
-       132
-      ],
-      [
-       55.5,
-       152
-      ],
-      [
-       56.5,
-       165
-      ],
-      [
-       57.5,
-       190
-      ],
-      [
-       58.5,
-       216
-      ],
-      [
-       59.5,
-       243
-      ],
-      [
-       60.5,
-       266
-      ],
-      [
-       61.5,
-       304
-      ],
-      [
-       62.5,
-       336
-      ],
-      [
-       63.5,
-       374
-      ],
-      [
-       64.5,
-       412
-      ],
-      [
-       65.5,
-       478
-      ],
-      [
-       66.5,
-       526
-      ],
-      [
-       67.5,
-       581
-      ],
-      [
-       68.5,
-       640
-      ],
-      [
-       69.5,
-       720
-      ],
-      [
-       70.5,
-       770
-      ],
-      [
-       71.5,
-       860
-      ],
-      [
-       72.5,
-       950
-      ],
-      [
-       73.5,
-       1040
-      ],
-      [
-       74.5,
-       1120
-      ],
-      [
-       75.5,
-       1220
-      ]
-     ],
-     "under": [
-      [
-       28.5,
-       1300
-      ],
-      [
-       29.5,
-       1160
-      ],
-      [
-       30.5,
-       1000
-      ],
-      [
-       31.5,
-       930
-      ],
-      [
-       32.5,
-       860
-      ],
-      [
-       33.5,
-       730
-      ],
-      [
-       34.5,
-       650
-      ],
-      [
-       35.5,
-       591
-      ],
-      [
-       36.5,
-       519
-      ],
-      [
-       37.5,
-       444
-      ],
-      [
-       38.5,
-       403
-      ],
-      [
-       39.5,
-       365
-      ],
-      [
-       40.5,
-       317
-      ],
-      [
-       41.5,
-       278
-      ],
-      [
-       42.5,
-       255
-      ],
-      [
-       43.5,
-       218
-      ],
-      [
-       44.5,
-       188
-      ],
-      [
-       45.5,
-       169
-      ],
-      [
-       46.5,
-       153
-      ],
-      [
-       47.5,
-       133
-      ],
-      [
-       48.5,
-       117
-      ],
-      [
-       49.5,
-       105
-      ],
-      [
-       50.5,
-       -106
-      ],
-      [
-       51.5,
-       -128
-      ],
-      [
-       52.5,
-       -140
-      ],
-      [
-       53.5,
-       -156
-      ],
-      [
-       54.5,
-       -178
-      ],
-      [
-       55.5,
-       -206
-      ],
-      [
-       56.5,
-       -226
-      ],
-      [
-       57.5,
-       -263
-      ],
-      [
-       58.5,
-       -306
-      ],
-      [
-       59.5,
-       -351
-      ],
-      [
-       60.5,
-       -392
-      ],
-      [
-       61.5,
-       -463
-      ],
-      [
-       62.5,
-       -526
-      ],
-      [
-       63.5,
-       -610
-      ],
-      [
-       64.5,
-       -700
-      ],
-      [
-       65.5,
-       -870
-      ],
-      [
-       66.5,
-       -1020
-      ],
-      [
-       67.5,
-       -1200
-      ],
-      [
-       68.5,
-       -1420
-      ],
-      [
-       69.5,
-       -1820
-      ],
-      [
-       70.5,
-       -2200
-      ],
-      [
-       71.5,
-       -2800
-      ],
-      [
-       72.5,
-       -3900
-      ],
-      [
-       73.5,
-       -5600
-      ],
-      [
-       74.5,
-       -7900
-      ],
-      [
-       75.5,
-       -10000
-      ]
-     ]
-    }
-   },
-   "home_abbr": "LAC",
-   "away_abbr": "SF",
-   "sim": {
-    "t0": 0,
-    "m0": -74,
-    "nt": 115,
-    "nm": 129,
-    "n": 20000,
-    "c": "zAYB/wEB/wEBAwOFAQIFAu8CAQUIAwQFAW8DCQEBAQUBbQQJBgEBcwIFBAMBAQIDAQUBaQEFCgUEBQcJAWkEAwcFBA0BYQIFEAMHAQYDAwUJBQRjBAUMBQMDAQEUBQEFAgMCXQQFAQUHAQEBCQECAQIDAgcBZRgFCwMPAQoDBQUDZQUDEQUVAwIBFAEBAQEBAwMBAQRjBgMDBQ0BDAEGAQUBAQEDAQgBAwMEAQIDAl0EAw0FFQENAQkBDAMJAREBBgEPAwEBAl8KAxoFIgEMAQ8BGwEDAQMBFQEFAQUBDQMBAQgDAwUBUwgDDAUJAQsBGQEZAwIBBgEQAQMBCgUCAQQJAVEEAwkFFAEDAwkDBwEJAQUBDAEBAQEBBwUGWQQDLQUoAQkDSQEBAQcBKwEEAzwBAQEEAQkFCFcTCRMBGAEDARABAwEDASEBDwECAQ0DAQEIAQEDAgsBSwMFDAMMAQwBAQEOAQEBCwEHAQkBCQELAQcBBwEBAQEBBAMEVQcFEQMaAQgDGwEXARYBJgEDAQMBIAEIARQBCQMGAQQDAQUBTQgFEgM1ARYDDgEtARABNgELAQIBHQE3AQIBFQEIAwkBBAEBAQIFAUsJBQ8DFQEQAQEBBwEjAQwBPAEeAQgBCwEdARsBFwEFAQIDDAEIAQIBAgkBRQkFCQMlARgBAQEhAQ0BCgFJAQgBCAEkAQwBEQEmAQoBBgEDAQEBBgEKAQEBAgUCRwgFEwMQAR4BAwEkATsBCAEvARsBAgEwASkBBAEXARIBAgEWAQ0DBQEDAQEBBAUBAwFBBAUUAwwBFwMLAUEBBgEaAR0BFQEOAToBBQEHAQwBDAEHAQ8BBQMEAwEBAgUBQwIFBQMfAQoDMAEWAQIBVwEIAQwBXQEJAQcBOAEDAQkBNgEGAQkBBAEBAQdNCAUhBRMBAQEWAWgBAgFUARkBBAEkARwBAgFOAQ0BBQEQAQYBAQElAQMDCwUBRQcFCAUwAQIBDAEnAQQBBgEaAQwBEwFqAQUBCwEQAQ0BCgE1AQIBBQEKAQQDCgMEBwE9AwUHBRQBAgEjARoBBAEIARkBDAE4ARcBFQERARkBDwEgAQUBDgEHAwgBBgMCAwFJCwUVAQEBHgE8AQIBHAFKAQEBNwEzAQgBGAE2AQcBMQEgAQEBFQEMAQEBCwEBAQIBAwUBQQQDEQUeAQwBCwEmAQEBBgFMAQoBFQE7AQkBIQFDAQsBBgEoAQcBEAEiAQMBBQEFAQEBAwECBQI/BAMEBRYBDwEMARQBAwEVAU0BKwElARoBDwElATwBPAEdAQsBCwERARQBCwEHAQIBAQEFAwFDAQMDBREBCgEWASIDEQFGASABTgEtAQMBIAFHASABMAEZAQMBFAEcAQoBEAEEAQIBCAEGAQIBAUUQBRIBDwEKATEBAgEDATsBHgEfAVEBBgEOAUoBIwEaATQBBwELASEBEwEGARABBAECAQcBAQECAQIFAjkCAwYFCAEJAREBGwEGAQkBGQEfAVkBKAEJARcBIAEdASQBGQEKAQoBCgEJAQwBCgEEAQIBAwEDAwEBAT0CAw0FCAEFAQEBKQEBAQ4BLAENAQcBHQEMASkBQQEQAU0BEQEEAR8BFgEEATABAgEBAQoBBAEBAQgFAQMBOwEFFAEEAQEBUgEEAQYBPwEJAQYB1QEBBQEVAVMBGQEIAacBAQQBCgEoAQYBAwEhAQEBAgEPBQEFATkCCQsBCgMEAQEBAwEsARwBBAE2ARUBGwEzAR4BDwEpAQgBBgEjARMBCgEQAQQBAQEHAQQDBgUBPwEDCQEGAwUBDwEPARYBDAEOAR8DKwEhAQ4BGgExARIBHQESAQ0BDwEgAQcBBwECAQUBAQEBAQEBAgMBNwEFAwMEAQMDDwEXARIBJwEGAQcBLAEoASIBSQEDAQoBRAE0ASgBNwEIAQQBKwEGAQsBCwMBAQ0JATsBAwoBAQMFASEBBwE5AQ0BBQEaAUIBEQFUARwBEAEpAUsBFwEnARMBBAEXARoBCwEXAQUDAQEDCwE7BQEHAwYBDgELASABEwEGARYBHQEaATQBGQEZAR4BIQEsAToBFQEHAQYBFgEPAQkBBAEEAwUDAwEBQQYBAQMEAQkBBwEfARQBBgEhARUBFQE8AR4BEQFCAR8BHAE/ARUBEAElAQoBCwEQAQoBCgEKAQIBA0EBAwMBBgEBAQMBFQMUAQwBBgEkASUBEAEpARgBFgE6ATMBGgEbARgBBAEpARUBEAEIAQsBAQEQAQMBAwEBAQEDAjMBBQIDAQEBAwYBDAEDAQoBCAEHAQ4BKwEHARkBEgERARABLwEQARUBCgEaAQ8BHAEJAQYBBQEJAQUBBwECAwMBAwUBOQEFBAEIAQIBFgEFAQIBJgEOAQgBRgEJAQUBWAEYAQ0BSwEIAQgBNgEMAQYBJgECAQMBEAECAQIBBTkBBQEFAgMCAQwDAwEFAwsBMwEDARIBEgEFARgBSQECAVgBFQEIARoBEQEDASQBCAEBAQsBBQMGAQIBAQECBQEBATEBBQIDAwEFAQEBAgEdAQIBDQEPAQMBBgE5AQ8BEgEWAQUBCQETARQBFgEsAQUBCgEIAQQBAwEQAQQBBQMCAwIDAQcBMQEDAQEFAwEBCgEGARABCgEGAQsBFwEFAS0BEgELARoBGQEEASgBDwEPAQUBCAEGAQgBBQEEBQQBAwEBAQEBATkBAwIBAQMGAQcBAwEMARMBAQEQARcBCAEUARgBAwElASkBBQEeASEBAgEZAR0BAgEOAQoBAwEBAQIBAQEDAQIDAQMBNQIFBAMBARQBBQEIAQwBBAEBASMBDQEQARkBCAEEASsBCAEMARQBBQEUASIBBAMLAQMBAwELAwMBAwEBAQEBAjEBCwEDAgEBAQUBCAEJAwYBHwEQAQ8BEAEIAQ4BJQEbAQ0BDgEEARIBEwETAQYBAwEFAQUDAwEDBQE9AQEBBQMBAgEMAQoBAgEHARYBDQEZARABAQEWASgBGQEVAQoBBQESARkBCgEKAQQBAwEFAQgBAwEDAQEDAgEBAQEBATkBBQQBAwEHAQIBAQEFAQoBCwEWARkBAwEIARMBCQEOAQsBBgEFARUBCAEGAQsBBgEDAQkBAwEEAQEFAQECOwMFBAEBAQUBAgEBAQYBCQELARIBDQEDAQwBDQEOAR8BEwEHAQgBCgEGARMBCAEFAQMBAgECAQQBAwMBAQEFATEBCwQFCQEBAQIBAwMEARMBAgEOAQ4BBAECAQsBBgEMAQ8BBQERAQIBAwEEAQQBAQELAQEBAQEBBQI9AQEDBQwBAgEBAQsBAgEBASIBAwEJARgBAgEFATUBBAEFARABCAEEAR0BAwEDAQgBAQEBAQgDAUEBBQEHAgEGAQUBAwECAQwBAwEKAQgBCQEQAQgBBwEIAQYBCAEDAQIBAwEHAQUBAQEGAQIBAQEDAQEDAjkBAQEBAQMBAQIBAQEDAQYBBAECAQUBCQEGAQYBBQEHAQkBAQEGAQIBAwEEAQgBBAEEAQMFBwEBAwEJATMBAQEDAQUDAQQBBQEFAQIBAgENAQQBCgERAwQBDgENAQ0BCAEGAQMBDwEHAQQBBwEBAwkBAQECAQEHAT8BAQEBAQEBAQ0BAQEBAQkBCAEEAQ4BBAEBAQQBDwECAQ8BBQMFAQ0BBgEDAQIDAgEDBQIFAgcBNQELAgECAQUBAwEJAQIBAQEFAQcBCQEFAQoBBQEEAQQBBAEGAQoBAQEBAQIDAQECSwEBAQEGAQIBAwEFAQMBAwEHAQQBAQEHAQQBCgEIAQcBAgEGAQQBBQEOAQMBAwEFAwEBAUUBCQMFAwEEAwQBAgEEAQkBBgEEAQEBAwEBAQcBBQEDAwEBAQECAQMDAQEBBQFDAQMBBwcDBAMEAwMBAgEEAwcBAgEFAQMBAgEDAQYDBAEFAwEBAQsBOwIHAQECAQEBAQEHAwIBCgEDAQIBCAECAQIBCQMCAQcBAgEBAQoFAwcBQwIDAQUBAQMBAQEEAQIBAQEEAQQBAgEFAQIBAgEDAQIDAQEBAwMBAgMEBQIJAUMBBwIBBAMBAQIDAQECAQEBAgEFAQEBAQEFAQEDCAsBCwE3AQcCAwEFAgEDAQIBBAECAQIBAQMEBQIBAwMDAQEBAQEBTwEHAQMBAQIBAQECBQMBAwECAQIBBQMEAQQDAQEBAwMBAQMBAQEHAU0DAQEBAQcDAwIDAQEBAQUBAwEBAQIFAQUBVQIBAQECAQEBAQMEAQYBAgEBAQEBAQEEAQIJAQkBTQEPAQEBAQUFAQECAQIDAQMBDQFLAQMBBQEFAgEDAwEHAgkDAwFdAQcBAQMBAwEBAQEBAQECAQMDAQUDXwIJAQEBAwEBAQMBAQEJAQsBSQEHAQUBBQIDAQcBBQEBAWMBCwEBAXkCAwEDAQEBBwEBAXEBCQETAUcBBwEBAQMBBwIRAXsBCQFxAW0BCQEBAQUBkwEB8wEB5wEBoQUBdwGDAwE=",
-    "sd": 13.1,
-    "msd": 11.7,
-    "center": "market"
-   }
-  },
-  {
    "id": "171aba127aaad3dcbe32a02fc194eb32",
    "league": "nfl",
    "week": 0,
@@ -14128,6 +13338,14 @@
     "spread": 2.5,
     "total": 47.5
    },
+   "p": {
+    "homeML": 0.4132,
+    "awayML": 0.5868,
+    "homeSp": 0.4937,
+    "awaySp": 0.5063,
+    "over": 0.484,
+    "under": 0.516
+   },
    "home_abbr": "DEN",
    "away_abbr": "BUF",
    "sim": {
@@ -14140,26 +13358,64 @@
     "sd": 13.1,
     "msd": 11.7,
     "center": "market"
+   }
+  },
+  {
+   "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "league": "nfl",
+   "week": 0,
+   "start": "2026-12-26T01:15+00:00",
+   "home": "Seattle Seahawks",
+   "away": "Los Angeles Rams",
+   "home_short": "Seahawks",
+   "away_short": "Rams",
+   "home_conf": "NFC",
+   "away_conf": "NFC",
+   "home_div": "NFC West",
+   "away_div": "NFC West",
+   "neutral": false,
+   "status": "upcoming",
+   "hp": null,
+   "ap": null,
+   "spread": -4.5,
+   "total": 40.5,
+   "book": "DraftKings",
+   "open": {
+    "spread": -4.5,
+    "total": 40.5
+   },
+   "home_abbr": "SEA",
+   "away_abbr": "LAR",
+   "sim": {
+    "t0": 0,
+    "m0": -60,
+    "nt": 105,
+    "nm": 129,
+    "n": 20000,
+    "c": "vgECgwIBewf/AQYJCHUEBQsFBPMBAwkQBQhvAwUIBQYFCHMLBwEFAmsCBQsDEQUUbwkFFQUJBRkDBWkBBQIFFQEBBQQDGGcCBQYFAQEBARIFCAMHZQQFGAURAQEBCwEoBSwDHWkIBSIBBgMjAQEFEQMXYwoDCAUIARcBFQECAxIFBQMDYQMDDgUhAQMBAQEeAw8BNgkFXwoDEQUUARcDZAECAQIBKwEVAy0FDl0FAwMFDQEHAwgBBAEIAQEBCAEIAyUFB18JBRcBBQEBATQBAQEbARoBAQEHATADIQUEWQUDHQUpAQ0BAQESARMBAQFzAQwDIgEuAzkFElcDCQkBEQMGAWEBCgEIAR0BEAEDAScBBgMSBQxVAQUJAwsBBAECARgBBgEpAR8BBAENASQBBQEGBQsFCVkZAxoBBwMsAToBAQFvAQYBAgFkASwDKAUtBQ1RAwUIAw8BEAMGAU8BAQE1ASMBBQEHAVYBBwECAYYBBSkFEE8EBQUDAwEKAQIBCwEJAQIBGAEOAQ4BFAEEAQ8BFAEBARYFDAUIUwcDFgEBAxsBFgEBARcBVQEHAUwBGAM8AS8BIAEsBRkFCFELAxEBDgMRATYBAwEBAVsBAgElAUkBBAECAWsBCgEuAScFIk8CBQMFFgMIARQBAQEKAQsBRwEOASoBFgEQAQcBIQEUAR0BDAUOAxlJAgUDBRIBAQEXAQkBAgERASMBIgFAAQwBBwE1ARUBAwEeAQIBBwEhBRYDAk0GBSEBCAEVAS4DBwFjAQgBUgFHAx8BiwEBAwEFAaABAxgBNwUfAwhFAgUIBQYBDQEFAS0BAgEEAR0BIAEUAVABCgEGASgBJQEKAVkBCQECASQBFAUUAwtFAQMBBQcBBwEJAQoBAgEPAQ4BCgEOASgBCgEvAREBFAEbARkBGwEOAQEBCQESBR4DAkMBAwEFCgECARUBEwMYAS8BBAEHAWADMQFXAQYBDQFTARQBLwEiAQEBCwEeCQFBAQMEBQYBCAMlAQEBBAEuAQ8BAwEWAU8BBAF0AR0BBAE2AUQBFgFZAQsBAQEcARgDEwUGQwIFAgELAQEBGgMHAQoBIAEHAQwBKQEXAQ0BHAEgAQ4BKwEYAQYBHgEKAQIBEQEEAwsFA0EDBQMBAQEBAQsBCwEMARYBBgEKAToBEwFXAS0BBQEpAVkBCgEPAawBAQMBHAEYAQMBBgETAwkFAT8IBQgBAgMKARUBAwE7AQ4BBAE8ATMBAwF0ARIBAwFtAToBAgElAQcBAgFCAQ8BAQEKARADCgUCQwIBBQMFARkBDgEOAQoBBAEIATgBCQE+ASsBCgESAUcBEgEKAV0BCwEGASQBBwMYARUDCEMBAwUBAQMDAQUBCAENAQoBCQEVAREBCwFjAQ4BHQEgAQUBEAEkARIBHQEJAQMBEwELAQIBBwUCRQQBAQMLAQYDOwECAQUBJgETAQMBHwEcAQsBYgEeAQIBQwFDARoBRwELAQEBGQEWAyIFBgUBMwEFAQMFAQMDAQEKAQEBDAEKAQIBGQErAQYBBQFsAQMBHgFCAQcBCAFUASkBHgE2AQUBAgEuAQYBAgENBQoFBDEBCQUFAQEEAQIBBQEOAQcBEAERAQkBDwEQAScBCwEhARMBEgEMARMBQAEXAQoBAwECARUBBwEHAQUFBQUEOQMBAgMDAQMDCAETAQgBGgELAQIBGwEhAQoBNgENAQUBQQEXAQIBVwEIAQoBHgEMAQEBEQEUAQYBCgUFBQE5BgMFAQMDAQEXAQQBFQEkAQMBCgE6AQIBSAEwAQgBEQFOAQ4BBAFPAxgBMAEGAQIBIQEGAQkBCwUHNwEFAgMBAQkDAgEHAQ0BBgEXAQUBCwERAREBHgEjAQ4BCQEhASMBCwETARgBBAETAREBBAEBARoBCgEFBwNBAwMEAQYBAgEXAQQBBgESAQkBDQENAR0BCAEuARQBCwEUARcBAQEaAQUBBwESAQMBAQEKAQEBAwcBMwEJAgEGAwIBBwMGARoBAwENARoBBgELAVQBCAEdASsBCAEUAUcBFgEyARgDCQEfAQYBAQEYAwIBBgUDNwEBAQMHAwQBBAEEAQcBCAEBAQUBIwEKAQEBGAENAQgBNAEYAQQBFwEqAQ8BJgEQAQIBDgEXAQEDAwMFAQoFAwMBKwEFAQUEBQIBBwMEAQEBBwEHAQkBCwERARgBJgEIASABFQENARMBLAEUARQBBwEFAQYBCAEKAQMBAwMCQQIDAQEDAQEBBAESAw4BDQEDAQ8BJAEPAQgBEgECAQ0BHAEIAQYBLQEDARABFwEDAQQBDAECAQIBAgUBNwELAQEBAwgBAQEFAQ0BBgECAR0BGwEIAT8BCgEGASkBHQEEAR8BEgECAScBDwEBAQUBGAEDAQoBAgUBAwI9AgMBAQEBAwEGAQQBBwEFAQUBEAEZAQ0BEAELAQoBFwEOARMBCAEIAQIBEwEHAQIBCQEFAwQBAgEBAQMBAgMBLwEDAQEBAwEBAgUGAQUBBwERAQMBBAERAQMBAwEXAQoBFAEVAQYBCQEaAQIBFwEKAQEBBAEJAQMBAgEMAwIBAQMBAQEDATUBAwMFAQECAQEBCAECAQIBEAEJAQEBIAEGAQoBKAENAQQBHgEiAQQBEQEDAxEBDgEBAQYFBwUBAQI3AQMCAQIDAQEEAQEBAQEGAQEBAwEPAQIBAwEHARABDwEXAQcBBAEeAQ8BFgEOAQUBBAEZAQUBAQEMBQEFATcBAwEDAQEDAQIDBQEBAQQBBAEFAQUBCAEFAQkBDAEKAQkBFAEEARcBEwELAQgBCQMNARIBAQEHAwEBAwEBBQErAQsBAwEDAgMEAQEBBQEGAQgBAgELAQYBAwEqAQIBBAEMAQoBAwEKAQoBBAEWAQIBAgEGAQYDAwEBAQE/AgUBAQMDAQELAQIBBwEIAQIBBgETAQQBAQEUAQMBBwEcAQQBCAEHAQYBAwESAQIDCwECAQQBCAUEMQEPAQECAwIBAwMEAQQBAwECAQwBBgEMAQEDBgEIAQoBAwEGAQcBAgEFAQQBBAMFAQQBBAEEAwEBAgEBAQE/AQECAQMBAQEFAQQBAwEEAQMBAQEOAQYBBwEJAQEBBAEHAQkBAQEQAQMBBAEGAQMBAQEFAQUBBEsBAQUFBQEBAQYBBAEBAQ8BDgEDAQgBCgEDAQUBDAEBAQQBDgECAQIBDgECAwYFBkcCAQIFAQEGAQMBDAEHAQEBAQECAQQBBwEIAQIBBwEWAQYBCQEDAQEBBAECAQMDBQUBBQEFAS8BDwQBAgMGAQQBAQECAQcDBQEEAQgBBAEIAQgBCAEEAQgBAwECAQIBBgECAwEBATsBEwIBAQEDAQQDBAEFAQEBAwENAQEBBAEFAQEBAQEKAQIBAwEGAQQDBgUBBQFDAgUFBQMBAQECAQcBBwEFAQYBAQEDAQUBBAEEAQQBAwMJAQQBAQEBAQIJAQEDBQI5AQsBAQEBAQEBAQEBBAEBAQMBBwMBAQYBAwEDAQEBBQMCAQMBAQEBAQEBAQEBTQEFAwEBAQMBAQEBAQQBAwMDAQMBAQECAQYBAgEBAQcBAgEDAQEDAQEBAQEBAQMBQQEBAQkBAQMDAQECAQIBAgEDAQMBBgEGBQIDBAEDBQMDAQEBDwExAQcBBQEBAgEBAQIFAwMEAQEBAwECAQMDAQEDAQIBAQEKAQEDBgEBAQEDAQMBBwEtARUBAQEFAgEBAQEBAwMCAwIBAQMBAwIFAgEBAwIBAVMCAQEDAwECBQIDAgEEAQIBBQECAQEDAgMDAQMDAgUDCwEBATsCAQEJAQMBAwIFAgEBAQIBAwEBAQEBBAMBAQQLAlUCAQEFAwEBAQEBAQMCAQEBAQMBBQEDAQ0BQQELAQkDAQIDAQUBBQMDAQMBBQEFAUkBAwERAQECAwMBBAEBAwYFAUUBGwMLAgECAwIDAQkBBQEFAVcBBwEBAQMCAwIDAVMBGwIHAQMBAwEHAQEBPQEVAQkBcQEdAQUBBQFZAREBBQIDAQMBBQEFAU8BFwEFAQEBAwEXAU8BEQENAWUBBwEDAQcBcQGLAQEBAQsBBQFtAQsBcQF1AZ0BAfcCAQ==",
+    "sd": 13.1,
+    "msd": 11.7,
+    "center": "market"
    },
    "p": {
-    "homeML": 0.4132,
-    "awayML": 0.5868,
-    "homeSp": 0.4937,
-    "awaySp": 0.5063,
-    "over": 0.484,
-    "under": 0.516
+    "homeML": 0.641,
+    "awayML": 0.359,
+    "homeSp": 0.4944,
+    "awaySp": 0.5057,
+    "over": 0.4796,
+    "under": 0.5204
    }
   }
  ],
  "nfl": {
-  "odds_asof": "2026-12-17T23:22+00:00",
-  "odds_remaining": 19614
+  "odds_asof": "2026-12-18T05:00+00:00",
+  "odds_remaining": 19600
  },
  "asof": {
-  "ncaaf": "2026-12-17T23:22:13+00:00",
-  "nfl": "2026-12-17T23:22:13+00:00"
+  "ncaaf": "2026-12-18T05:00:59+00:00",
+  "nfl": "2026-12-18T05:00:59+00:00"
  },
- "lines_generated": "2026-12-17T23:22:13+00:00",
+ "lines_generated": "2026-12-18T05:00:59+00:00",
  "rankings": {
   "3": {
    "Texas": 1,
@@ -14516,8 +13772,6 @@
  "rankings_season": 2026,
  "alt_generated": "2026-12-17T19:41+00:00",
  "logos": {
-  "Los Angeles Chargers": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-  "San Francisco 49ers": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
   "Philadelphia Eagles": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
   "Seattle Seahawks": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
   "Buffalo Bills": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
@@ -14550,8 +13804,6 @@
   "New England Patriots": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
  },
  "colors": {
-  "Los Angeles Chargers": "#0080C6",
-  "San Francisco 49ers": "#AA0000",
   "Philadelphia Eagles": "#004C54",
   "Seattle Seahawks": "#002244",
   "Buffalo Bills": "#00338D",
