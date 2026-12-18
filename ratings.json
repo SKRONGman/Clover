@@ -14415,6 +14415,14 @@
     "spread": 3.5,
     "total": 47.5
    },
+   "p": {
+    "homeML": 0.4035,
+    "awayML": 0.5965,
+    "homeSp": 0.4991,
+    "awaySp": 0.5009,
+    "over": 0.4772,
+    "under": 0.5229
+   },
    "home_abbr": "CMU",
    "away_abbr": "MRSH",
    "home_conf": "Mid-American",
@@ -14433,26 +14441,18 @@
     "sd": 15.2,
     "msd": null,
     "center": "market"
-   },
-   "p": {
-    "homeML": 0.4035,
-    "awayML": 0.5965,
-    "homeSp": 0.4991,
-    "awaySp": 0.5009,
-    "over": 0.4772,
-    "under": 0.5229
    }
   }
  ],
  "nfl": {
-  "odds_asof": "2026-12-18T23:05+00:00",
-  "odds_remaining": 19520
+  "odds_asof": "2026-12-18T23:23+00:00",
+  "odds_remaining": 19518
  },
  "asof": {
-  "ncaaf": "2026-12-18T23:05:44+00:00",
-  "nfl": "2026-12-18T23:05:44+00:00"
+  "ncaaf": "2026-12-18T23:23:09+00:00",
+  "nfl": "2026-12-18T23:23:09+00:00"
  },
- "lines_generated": "2026-12-18T23:05:44+00:00",
+ "lines_generated": "2026-12-18T23:23:09+00:00",
  "rankings": {
   "3": {
    "Texas": 1,
