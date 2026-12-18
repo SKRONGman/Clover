@@ -13384,6 +13384,14 @@
     "spread": -4.5,
     "total": 40.5
    },
+   "p": {
+    "homeML": 0.641,
+    "awayML": 0.359,
+    "homeSp": 0.4944,
+    "awaySp": 0.5057,
+    "over": 0.4796,
+    "under": 0.5204
+   },
    "home_abbr": "SEA",
    "away_abbr": "LAR",
    "sim": {
@@ -13396,26 +13404,18 @@
     "sd": 13.1,
     "msd": 11.7,
     "center": "market"
-   },
-   "p": {
-    "homeML": 0.641,
-    "awayML": 0.359,
-    "homeSp": 0.4944,
-    "awaySp": 0.5057,
-    "over": 0.4796,
-    "under": 0.5204
    }
   }
  ],
  "nfl": {
-  "odds_asof": "2026-12-18T05:00+00:00",
-  "odds_remaining": 19600
+  "odds_asof": "2026-12-18T11:08+00:00",
+  "odds_remaining": 19592
  },
  "asof": {
-  "ncaaf": "2026-12-18T05:00:59+00:00",
-  "nfl": "2026-12-18T05:00:59+00:00"
+  "ncaaf": "2026-12-18T11:08:16+00:00",
+  "nfl": "2026-12-18T11:08:16+00:00"
  },
- "lines_generated": "2026-12-18T05:00:59+00:00",
+ "lines_generated": "2026-12-18T11:08:16+00:00",
  "rankings": {
   "3": {
    "Texas": 1,
