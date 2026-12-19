@@ -28246,5 +28246,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874295,
+  "league": "ncaaf",
+  "start": "2026-12-19T01:00+00:00",
+  "home": "BYU",
+  "away": "Indiana",
+  "hp": 31.0,
+  "ap": 21.0,
+  "spread": -1.5,
+  "total": 43.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5389,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4611,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -1.5,
+    "p": 0.4969,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 1.5,
+    "p": 0.5031,
+    "result": "miss"
+   },
+   "over": {
+    "line": 43.5,
+    "p": 0.4786,
+    "result": "hit"
+   },
+   "under": {
+    "line": 43.5,
+    "p": 0.5214,
+    "result": "miss"
+   }
+  }
  }
 ]
