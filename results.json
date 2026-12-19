@@ -28290,5 +28290,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874296,
+  "league": "ncaaf",
+  "start": "2026-12-19T17:00+00:00",
+  "home": "Tennessee",
+  "away": "Iowa",
+  "hp": 24.0,
+  "ap": 25.0,
+  "spread": -4.0,
+  "total": 36.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.6075,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.3925,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": -4.0,
+    "p": 0.4938,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 4.0,
+    "p": 0.5062,
+    "result": "hit"
+   },
+   "over": {
+    "line": 36.5,
+    "p": 0.4742,
+    "result": "hit"
+   },
+   "under": {
+    "line": 36.5,
+    "p": 0.5259,
+    "result": "miss"
+   }
+  }
  }
 ]
