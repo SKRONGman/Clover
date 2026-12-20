@@ -28380,6 +28380,50 @@
   }
  },
  {
+  "id": 401874298,
+  "league": "ncaaf",
+  "start": "2026-12-20T00:30+00:00",
+  "home": "Miami",
+  "away": "Texas Tech",
+  "hp": 35.0,
+  "ap": 33.0,
+  "spread": -8.5,
+  "total": 61.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.7146,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.2854,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -8.5,
+    "p": 0.5072,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 8.5,
+    "p": 0.4928,
+    "result": "hit"
+   },
+   "over": {
+    "line": 61.5,
+    "p": 0.4895,
+    "result": "hit"
+   },
+   "under": {
+    "line": 61.5,
+    "p": 0.5105,
+    "result": "miss"
+   }
+  }
+ },
+ {
   "id": "784568b1df055bf7eb8780c110d5e910",
   "league": "nfl",
   "start": "2026-12-20T01:20+00:00",
