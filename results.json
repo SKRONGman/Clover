@@ -28334,5 +28334,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874297,
+  "league": "ncaaf",
+  "start": "2026-12-19T20:30+00:00",
+  "home": "Texas",
+  "away": "Boise State",
+  "hp": 44.0,
+  "ap": 18.0,
+  "spread": -18.5,
+  "total": 51.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.8852,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.1148,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -18.5,
+    "p": 0.503,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 18.5,
+    "p": 0.497,
+    "result": "miss"
+   },
+   "over": {
+    "line": 51.5,
+    "p": 0.4935,
+    "result": "hit"
+   },
+   "under": {
+    "line": 51.5,
+    "p": 0.5065,
+    "result": "miss"
+   }
+  }
  }
 ]
