@@ -28466,5 +28466,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874407,
+  "league": "ncaaf",
+  "start": "2026-12-21T16:00+00:00",
+  "home": "Middle Tennessee",
+  "away": "App State",
+  "hp": 10.0,
+  "ap": 45.0,
+  "spread": 7.0,
+  "total": 51.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3167,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6833,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 7.0,
+    "p": 0.5036,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -7.0,
+    "p": 0.4964,
+    "result": "hit"
+   },
+   "over": {
+    "line": 51.5,
+    "p": 0.4847,
+    "result": "hit"
+   },
+   "under": {
+    "line": 51.5,
+    "p": 0.5153,
+    "result": "miss"
+   }
+  }
  }
 ]
