@@ -28510,5 +28510,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874408,
+  "league": "ncaaf",
+  "start": "2026-12-21T19:30+00:00",
+  "home": "Texas State",
+  "away": "Western Michigan",
+  "hp": 65.0,
+  "ap": 17.0,
+  "spread": -13.5,
+  "total": 56.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.8232,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.1768,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -13.5,
+    "p": 0.5049,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 13.5,
+    "p": 0.4951,
+    "result": "miss"
+   },
+   "over": {
+    "line": 56.5,
+    "p": 0.4925,
+    "result": "hit"
+   },
+   "under": {
+    "line": 56.5,
+    "p": 0.5075,
+    "result": "miss"
+   }
+  }
  }
 ]
