@@ -28686,5 +28686,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874415,
+  "league": "ncaaf",
+  "start": "2026-12-24T19:30+00:00",
+  "home": "Tulane",
+  "away": "Wyoming",
+  "hp": 26.0,
+  "ap": 34.0,
+  "spread": 1.5,
+  "total": 46.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.4612,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.5388,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 1.5,
+    "p": 0.5007,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -1.5,
+    "p": 0.4993,
+    "result": "hit"
+   },
+   "over": {
+    "line": 46.5,
+    "p": 0.4859,
+    "result": "hit"
+   },
+   "under": {
+    "line": 46.5,
+    "p": 0.5141,
+    "result": "miss"
+   }
+  }
  }
 ]
