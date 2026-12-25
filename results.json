@@ -28730,5 +28730,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874416,
+  "league": "ncaaf",
+  "start": "2026-12-25T00:00+00:00",
+  "home": "UNLV",
+  "away": "San Diego State",
+  "hp": 47.0,
+  "ap": 25.0,
+  "spread": -5.5,
+  "total": 50.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.6378,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.3622,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -5.5,
+    "p": 0.5024,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 5.5,
+    "p": 0.4975,
+    "result": "miss"
+   },
+   "over": {
+    "line": 50.5,
+    "p": 0.4793,
+    "result": "hit"
+   },
+   "under": {
+    "line": 50.5,
+    "p": 0.5206,
+    "result": "miss"
+   }
+  }
  }
 ]

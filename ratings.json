@@ -1477,44 +1477,6 @@
  },
  "upcoming": [
   {
-   "id": 401874414,
-   "league": "ncaaf",
-   "week": 1,
-   "post": true,
-   "start": "2026-12-24T02:00+00:00",
-   "tbd": false,
-   "home": "New Mexico",
-   "away": "Liberty",
-   "fcs": false,
-   "neutral": true,
-   "status": "final",
-   "hp": 34.0,
-   "ap": 20.0,
-   "spread": 3.5,
-   "total": 43.5,
-   "book": "DraftKings",
-   "open": {
-    "spread": 3.0,
-    "total": 43.5
-   },
-   "p": {
-    "homeML": 0.4083,
-    "awayML": 0.5917,
-    "homeSp": 0.4986,
-    "awaySp": 0.5014,
-    "over": 0.4785,
-    "under": 0.5215
-   },
-   "home_abbr": "UNM",
-   "away_abbr": "LIB",
-   "home_conf": "Mountain West",
-   "away_conf": "Conference USA",
-   "proj_home": 25.4,
-   "proj_away": 22.8,
-   "home_rank": 25,
-   "away_rank": null
-  },
-  {
    "id": 401874415,
    "league": "ncaaf",
    "week": 1,
@@ -1707,9 +1669,9 @@
    "away": "San Diego State",
    "fcs": false,
    "neutral": true,
-   "status": "live",
-   "hp": null,
-   "ap": null,
+   "status": "final",
+   "hp": 47.0,
+   "ap": 25.0,
    "spread": -5.5,
    "total": 50.5,
    "book": "DraftKings",
@@ -2439,724 +2401,6 @@
    "away_rank": null
   },
   {
-   "id": "3f226ec5402c6ec4d84a59be80c2fa67",
-   "league": "nfl",
-   "week": 0,
-   "start": "2026-12-25T01:18+00:00",
-   "home": "Philadelphia Eagles",
-   "away": "Houston Texans",
-   "home_short": "Eagles",
-   "away_short": "Texans",
-   "home_conf": "NFC",
-   "away_conf": "AFC",
-   "home_div": "NFC East",
-   "away_div": "AFC South",
-   "neutral": false,
-   "status": "upcoming",
-   "hp": null,
-   "ap": null,
-   "spread": 6.5,
-   "total": 35.5,
-   "book": "DraftKings",
-   "open": {
-    "spread": 8.5,
-    "total": 37.5
-   },
-   "p": {
-    "homeML": 0.2809,
-    "awayML": 0.7191,
-    "homeSp": 0.4997,
-    "awaySp": 0.5003,
-    "over": 0.4837,
-    "under": 0.5163
-   },
-   "alt": {
-    "book": "draftkings",
-    "asof": "2026-12-24T20:35+00:00",
-    "spreads": {
-     "home": [
-      [
-       -13.5,
-       1200
-      ],
-      [
-       -12.5,
-       1100
-      ],
-      [
-       -11.5,
-       1000
-      ],
-      [
-       -10.5,
-       920
-      ],
-      [
-       -9.5,
-       800
-      ],
-      [
-       -8.5,
-       740
-      ],
-      [
-       -7.5,
-       670
-      ],
-      [
-       -6.5,
-       537
-      ],
-      [
-       -5.5,
-       468
-      ],
-      [
-       -4.5,
-       426
-      ],
-      [
-       -3.5,
-       369
-      ],
-      [
-       -2.5,
-       278
-      ],
-      [
-       -1.5,
-       253
-      ],
-      [
-       1.5,
-       195
-      ],
-      [
-       2.5,
-       175
-      ],
-      [
-       3.5,
-       127
-      ],
-      [
-       4.5,
-       111
-      ],
-      [
-       5.5,
-       100
-      ],
-      [
-       6.5,
-       -111
-      ],
-      [
-       7.5,
-       -148
-      ],
-      [
-       8.5,
-       -166
-      ],
-      [
-       9.5,
-       -180
-      ],
-      [
-       10.5,
-       -219
-      ],
-      [
-       11.5,
-       -245
-      ],
-      [
-       12.5,
-       -273
-      ],
-      [
-       13.5,
-       -319
-      ],
-      [
-       14.5,
-       -393
-      ],
-      [
-       15.5,
-       -439
-      ],
-      [
-       16.5,
-       -508
-      ],
-      [
-       17.5,
-       -650
-      ],
-      [
-       18.5,
-       -760
-      ],
-      [
-       19.5,
-       -890
-      ],
-      [
-       20.5,
-       -1100
-      ],
-      [
-       21.5,
-       -1440
-      ],
-      [
-       22.5,
-       -1700
-      ],
-      [
-       23.5,
-       -2200
-      ],
-      [
-       24.5,
-       -3400
-      ],
-      [
-       25.5,
-       -4700
-      ],
-      [
-       26.5,
-       -7600
-      ],
-      [
-       27.5,
-       -10000
-      ]
-     ],
-     "away": [
-      [
-       -27.5,
-       1280
-      ],
-      [
-       -26.5,
-       1100
-      ],
-      [
-       -25.5,
-       1000
-      ],
-      [
-       -24.5,
-       920
-      ],
-      [
-       -23.5,
-       780
-      ],
-      [
-       -22.5,
-       700
-      ],
-      [
-       -21.5,
-       640
-      ],
-      [
-       -20.5,
-       552
-      ],
-      [
-       -19.5,
-       486
-      ],
-      [
-       -18.5,
-       437
-      ],
-      [
-       -17.5,
-       391
-      ],
-      [
-       -16.5,
-       327
-      ],
-      [
-       -15.5,
-       291
-      ],
-      [
-       -14.5,
-       267
-      ],
-      [
-       -13.5,
-       224
-      ],
-      [
-       -12.5,
-       196
-      ],
-      [
-       -11.5,
-       178
-      ],
-      [
-       -10.5,
-       161
-      ],
-      [
-       -9.5,
-       134
-      ],
-      [
-       -8.5,
-       124
-      ],
-      [
-       -7.5,
-       111
-      ],
-      [
-       -6.5,
-       -108
-      ],
-      [
-       -5.5,
-       -133
-      ],
-      [
-       -4.5,
-       -148
-      ],
-      [
-       -3.5,
-       -171
-      ],
-      [
-       -2.5,
-       -240
-      ],
-      [
-       -1.5,
-       -272
-      ],
-      [
-       1.5,
-       -368
-      ],
-      [
-       2.5,
-       -413
-      ],
-      [
-       3.5,
-       -597
-      ],
-      [
-       4.5,
-       -730
-      ],
-      [
-       5.5,
-       -840
-      ],
-      [
-       6.5,
-       -1040
-      ],
-      [
-       7.5,
-       -1580
-      ],
-      [
-       8.5,
-       -1960
-      ],
-      [
-       9.5,
-       -2300
-      ],
-      [
-       10.5,
-       -3500
-      ],
-      [
-       11.5,
-       -4900
-      ],
-      [
-       12.5,
-       -7200
-      ],
-      [
-       13.5,
-       -10000
-      ]
-     ]
-    },
-    "totals": {
-     "over": [
-      [
-       16.5,
-       -10000
-      ],
-      [
-       17.5,
-       -7400
-      ],
-      [
-       18.5,
-       -5100
-      ],
-      [
-       19.5,
-       -2300
-      ],
-      [
-       20.5,
-       -1740
-      ],
-      [
-       21.5,
-       -1460
-      ],
-      [
-       22.5,
-       -1040
-      ],
-      [
-       23.5,
-       -760
-      ],
-      [
-       24.5,
-       -680
-      ],
-      [
-       25.5,
-       -562
-      ],
-      [
-       26.5,
-       -448
-      ],
-      [
-       27.5,
-       -378
-      ],
-      [
-       28.5,
-       -342
-      ],
-      [
-       29.5,
-       -278
-      ],
-      [
-       30.5,
-       -231
-      ],
-      [
-       31.5,
-       -205
-      ],
-      [
-       32.5,
-       -182
-      ],
-      [
-       33.5,
-       -150
-      ],
-      [
-       34.5,
-       -133
-      ],
-      [
-       35.5,
-       -115
-      ],
-      [
-       36.5,
-       -101
-      ],
-      [
-       37.5,
-       117
-      ],
-      [
-       38.5,
-       129
-      ],
-      [
-       39.5,
-       148
-      ],
-      [
-       40.5,
-       169
-      ],
-      [
-       41.5,
-       194
-      ],
-      [
-       42.5,
-       214
-      ],
-      [
-       43.5,
-       249
-      ],
-      [
-       44.5,
-       284
-      ],
-      [
-       45.5,
-       317
-      ],
-      [
-       46.5,
-       353
-      ],
-      [
-       47.5,
-       411
-      ],
-      [
-       48.5,
-       452
-      ],
-      [
-       49.5,
-       505
-      ],
-      [
-       50.5,
-       568
-      ],
-      [
-       51.5,
-       650
-      ],
-      [
-       52.5,
-       720
-      ],
-      [
-       53.5,
-       810
-      ],
-      [
-       54.5,
-       900
-      ],
-      [
-       55.5,
-       1020
-      ],
-      [
-       56.5,
-       1100
-      ],
-      [
-       57.5,
-       1240
-      ]
-     ],
-     "under": [
-      [
-       16.5,
-       1200
-      ],
-      [
-       17.5,
-       1100
-      ],
-      [
-       18.5,
-       1020
-      ],
-      [
-       19.5,
-       800
-      ],
-      [
-       20.5,
-       700
-      ],
-      [
-       21.5,
-       640
-      ],
-      [
-       22.5,
-       536
-      ],
-      [
-       23.5,
-       438
-      ],
-      [
-       24.5,
-       405
-      ],
-      [
-       25.5,
-       353
-      ],
-      [
-       26.5,
-       296
-      ],
-      [
-       27.5,
-       258
-      ],
-      [
-       28.5,
-       238
-      ],
-      [
-       29.5,
-       199
-      ],
-      [
-       30.5,
-       168
-      ],
-      [
-       31.5,
-       151
-      ],
-      [
-       32.5,
-       135
-      ],
-      [
-       33.5,
-       112
-      ],
-      [
-       34.5,
-       100
-      ],
-      [
-       35.5,
-       -104
-      ],
-      [
-       36.5,
-       -131
-      ],
-      [
-       37.5,
-       -156
-      ],
-      [
-       38.5,
-       -173
-      ],
-      [
-       39.5,
-       -200
-      ],
-      [
-       40.5,
-       -232
-      ],
-      [
-       41.5,
-       -270
-      ],
-      [
-       42.5,
-       -302
-      ],
-      [
-       43.5,
-       -362
-      ],
-      [
-       44.5,
-       -425
-      ],
-      [
-       45.5,
-       -489
-      ],
-      [
-       46.5,
-       -563
-      ],
-      [
-       47.5,
-       -700
-      ],
-      [
-       48.5,
-       -800
-      ],
-      [
-       49.5,
-       -950
-      ],
-      [
-       50.5,
-       -1160
-      ],
-      [
-       51.5,
-       -1500
-      ],
-      [
-       52.5,
-       -1840
-      ],
-      [
-       53.5,
-       -2400
-      ],
-      [
-       54.5,
-       -3200
-      ],
-      [
-       55.5,
-       -5000
-      ],
-      [
-       56.5,
-       -7200
-      ],
-      [
-       57.5,
-       -10000
-      ]
-     ]
-    }
-   },
-   "home_abbr": "PHI",
-   "away_abbr": "HOU",
-   "sim": {
-    "t0": 0,
-    "m0": -70,
-    "nt": 101,
-    "nm": 129,
-    "n": 20000,
-    "c": "xgEM/wIZBRP/Ajh7HAkSdRgLD3MBAzQFHXVWAywHLAMvbwQDAwkEAwJtEAMmBTEFGQMIazgJFwE6BTsDE2kjBWsDAQElAQQJCGcOBRcDKAECAQIBEwMMBQRlLwVvA04BJgMTAT4DJgUKYzEFLQMCAVcBAgECAS0BAwMWBRVhDAUNA2UBBgEFARMBAQEDAUwDAgUDXx8FTAMhAWsBAQEvATMDCwEmAyUFBV1cBWsDEAEvBXcBBAM9AQMDHQUSWxYFDQUJAQkBCwEEAQ4BBQEDAQMBHgMEBQtZLwUtBZUBAQEBQQEZAQEBFgEiAxoBLQMGBQZXKAVuBa4BAQMBAwF8AQIBBAFbASABAQEfBSAFBVUQBSMFDQECASkBUgEIAQEBBwFDARsBAQEOBQkFAVMTBXIFLQENAScBfAEJARYBIgEEAS4BLQMUBRYFA1c+BVoBNQELAXMBCQEGAXMBEwEFAVkBBQMmBQwFBVEtAxYFJgFYARgBGAEFAREBMwFDAQ8BAgEMAQkBIQEPBQUFAU8YAy4FGQEjAS0BRgEBARMBawEcAQ8BIQMSARUBDwECBQRTCwM2BXQBGAEOAYsBAQYBAgFlAQ0BCAGZAQEDAQMBPAENAQMBFQUKUSADEwUKAU8BAQE6AQUBCwEOAWoBAgFBAQwBBgECAR8BBQEQARYFBQMBSxcDIQUhAUQBAwE6AQMBEAE2AQgBGAEEAQcBGgEWAQEBCgEPAREBCQUCTSADLQUyASEDlgEBAQEHAWwBHwECAXYBGgENAUwBBgMbAQEBBwEJBQkDAkcXAyQFFAE7AQEBJwEEAQUBLgFLAQIBCAFJAQUBHgEdAQUBAQE5AQEBCgEEBQUDAkUMAxQFEQEVAQMBGQFuAREBGgEgARABHgF+ARIBCAESAQ0BCgMXAwcBAk0HAxoFKwEVAQEBIwFWARMBWgEOAQgBPgEwASQBPAEDAQQBIAEIAQIBDgMCAQoFAgMBQRUFHgMgAS0BAwELAWABBgFDAToBBwEUAWUBCAE1ASEBBAETAS0BAwEkAQQDAwEGBQVDBQUPAw4BHAEDAQsBLAEiAQ4BKQEKARcBJgENAUIBLgEOAQwBEQEIAQMBDgECAwUBBAMFQwEFDwMaARIBAwEVASkBAgE6AQgBBAE4ARUBBAFiAQEBEgEuAQsBBQEQAQgBCAEHAwEBAgMBQQUFGQMUAR0BAQEUAT0BAwF3ARsBBQErAUwBAQEHATgBBAElASIBAgEOATwBBAEPAQUDBAEEAwY/BgULAw4BHAEDAQYBNAEDARoBRQEEAQwBRgEGAQQBOwEbAQQBKwEIAQQBEwEGAw8BAQMIAQIDAj0FBQcDFwEVAQMBDAEJAQYBDQEMAQ8BGQEOAQUBEwEoAQYBGAEKAQsBBgEHAREBEwEBAQMBAQMGAQEDAQUBNQsFCQMQARoBAgETASwBAQEJAWoBBAEsAScDEAEtAQMBOQEYAw4BIgECAQYBGgECAQgBBAMEAQQJATMGBQkDBwEPAQEBBAEuAwEBSAEGASwBOwEGAQQBKwEiAQYBSQEGAQMBIwEKAQUBCQEBAQEBCgUBBQEFATEBBQUFCAEEAQ0BEwEEAQUBGAEDASQBKgELAQgBDAEcAR0BEQEOAQUBBQESARgBAwEGBQFBAQUDBRYDBQERAQEBCQEqAQIBFgEpAQUBEAEYAQQBHgEjAQkBEQENAQQBGQESAQEBCAEEAwEBAj0CBQcFGQEBAQUBRQECAQIBJgERAQ0BHgEKAQgBKwEWAQgBIgEHAQ4BHAEEAwoBBAEBAQUFCgECAwEFATEBBQgFBwECAQMBDwECAQEBEAEcARIBCAEBAQ8BFAEaARwBBAEIAQ4BEAEOAQIBAwEEAQoBBQEFBQMBAQkBLwEFCAUGAQUBBQENAQEBBgEFAQ0BGgEZAw0BFgELAQgBEwEDAQoBHgEFAQYBFAMIAQoBAgEIAQEDAQECPQIFDAEGAQEBDwECAQUBGgEJAQ4BGQECAQQBSQEGAQYBSAECAQQBGQEXAQMBFgEDAwcBAwMDAQQDAQEBCQEtAgMBBQYBCQEBAQkBAgECASABFQEOARkBBAELAQ4BHAEBARUBBgEGAQYBCgEDAQYBFgEEAQUBBQEBAQMBBgcCAwExAQMDBQIBBwECAQYFDwELAQMBCwEBAQkBFQEGAQkBCQEEAQ4BGgEDAQ8BAQEJAQYBBAMCAQMBAQEEBQIDATEBAwEFBAEBAQQBCwMBARMBEQEBAR0BAQEDARoBCQEEAQ0BDgEFARgBBgECARcBAgEDAQoBBAMJAQEDBD0BBwgDBwMBAQUBCAEBASABAQEBAQ4BDwEDAREBFwEGAQkBCgECAQEBCAECAQUBAgMCAQkDAQECBQExAQkBAQEDBAEBAQIBBgEGAQMBCwECAQkBCgEHAQIBCgEPAQQBCgEFAQgBCwEOAQkBAgEEAQMBBQEBAQIDAUMDAwcDAwEIAQQBAQEJAQkBAwEaAQQBAwERARQBBAENAQMBAwENAQkBBQEGAwEBBQUCBQEFAgUBNwQFBgEGAwEBHQMKAQoBAQEIARoBAwENAQQBAgECAQoBAgETAQUBAQECAQMBAgEBAQE7AQcBBQkBAQEFAQcBAQEGAQMBBgEBAQMBAwEHAQcBCQEGAQgBAgEEAQcBAwEFAQYBAQEBAQEBAwECAQIBAQMBPwEDBAEBAQcBBAEBAQkBCQEIAQUBBQECAQkBBwEBARcDBQEHAQQBAgEJAQYBAQEEAwEBAg8BKQELAQMDAQIDBQEBAwcBCQECAQoBBQEBAQkBCgECAQQBBAEFAQgBCAEDAQEBDwMEAQIDAQECAQMBAgcCAQEvAQUBAwEBAgMBAQIDAwEGAwcBCAECAQMBCQEDAQMBBQMBAQQBAQEDAQEBBgECAQQDAgEDAQFLBAEBAQEBBQEDAwUBAQEBAQUBBQECAQMBCgEBAQYBAwEBAQYBAQEBAQMDAQEBBQILATEBAQEFAgMCAwEBAwEBAwIBBQEBAQgBBAECAQQBEQMHAQMDAgEHAQIBCQEDAwEBAwEBAQELATMBBQMDAQEEAwEBBgUEAwMBCAMBAQcBAQECAQgBAgEBAQQBAgEBAQQBAQMBAQEBAgcCPQEJAQUBAQIDBgEBAwIBAwEEAQQBAgMCAQIDBAEEAQEBAgMBAwEBAQUBMwEHAg0BAQEBBAEBAQEBBQMEAQQBAQECAQIDAQECAQEBAQEDAwMFAQUBPwEFAwUCBQYBAQEBAQMFBAEBAQEBAQEBAwEBAgECAQEDAQEFBQIFAT0BBQEFAQMCAQQBAQEBAQIBAQECAQEBBAEDAwEBAQMFAQEBAQMCAwINAQMBNQIJAgEBAwIBAQECAQMDAQEBAQEDAwEEAwEBAwMDAQEDAQEDAQEHATMBEQEBAQUBAQEDAQMDBQIBAwEBAQEFBAUEAwEBAwEBAQEBAgEBAwEHAT0CCQIDAQEBAwEBBAECAwIBAwEBAQEBAwcBBwEDAQEBAQFNAQUBAQEBAQEBBQIDAQMBBwEFAQEBAQEBAUUBBwEDAgEBAwMFAgUDBQEBAQMBBQMBAQMBDQFHAQEBAwILAQEEAwEBAQUBBwEBAQEDQQEbAQMBBQEDAQUBAQIBAV0BAQEDAg0BAQEDAQUBDQE7ARkBDQEBAgUBBQMDAQMBBwFZAQkBBQEFAQMBBwFhAR0BWwEDAQUBAQEDAQcBZwEjAQMBVQEFARsBAwEFAQMBVwEFAQkBEQFhARkB8wEBAwEFAe8BAREBTwEnAYEEAYkDAZMCAQ==",
-    "sd": 13.1,
-    "msd": 11.7,
-    "center": "market"
-   }
-  },
-  {
    "id": "2828c07018dfafbe96aba205809cc7ac",
    "league": "nfl",
    "week": 0,
@@ -3174,19 +2418,19 @@
    "hp": null,
    "ap": null,
    "spread": -3.0,
-   "total": 48.5,
+   "total": 47.5,
    "book": "DraftKings",
    "open": {
     "spread": -4.5,
     "total": 48.5
    },
    "p": {
-    "homeML": 0.6041,
-    "awayML": 0.3959,
-    "homeSp": 0.5026,
-    "awaySp": 0.4974,
-    "over": 0.489,
-    "under": 0.511
+    "homeML": 0.6037,
+    "awayML": 0.3963,
+    "homeSp": 0.5034,
+    "awaySp": 0.4966,
+    "over": 0.484,
+    "under": 0.516
    },
    "alt": {
     "book": "draftkings",
@@ -3972,7 +3216,7 @@
     "nt": 113,
     "nm": 129,
     "n": 20000,
-    "c": "vwcBiwEBgQECdwSFAQQFAm8DCwF3BAkDBQFvAgULBQYFA3UECwFrAgUEAQEBAQUDawEDAQUJAQYDEAULAwFvAQEDAwMBAQUCbQEDAwEBAQEBAgEHAQoFAgMDYQIFBAMNAQMDEQMDARIFDAMDXwEFDwMGAQcFGAUDBQgDBmcCAQQDAgEBAQwDBgEIBQMDAlsBBQYDCQUPAQYDEQMCARcJAlkCBQwDCQEFAwgBIAMoAQcDCQERAx0FBVcBBQIDAQEFAwUBCwMIAQYBAQMHAQQJAlsBBREDEAEFAxMBCQEGARMBAQEEARcDAwUBUwQFBQUfAxABDgMGATEDJwETAwsBHgMUXQQFBwECAQMBDgEBAQUBEAEZAQMBIQEBAQEBDQEMAwkFBFEBCQIBAwEIAQYBAgEGAQoBCAFCAwUBCgMCAR4DAgUBTwIDBwUMAQMBHwESAxYBMwEBAQ8BEgMcAR0BAQEXBQsFCFEEBQcBCAEHASgBAQEDAS0BCAEHATwBAwMjAQkBAQEhBRUFAksCAwMFBQEDARABCAEBAQ4BCAEMAQcBBQEOAQoBAgEVAQ8BAQEDBQQFAkkBAwQFBwECAQIBGAEFARwBIAEEAQcBXAEEASUBFwMQATUDDgUJUQMFEQEDAycBAgEOAT8BCAECAVgBCwEUAUwBAwEBAVUBBAEQAScFFQMCRwEJBQEGAwgBAQEYARUBEgEIAQUBCwEtARkBFQEGAw0BFQEKAQgFCAMCTwwBAwMQAQEBDgFZAQcBCwEkAQkBJgFgAQcBIQEVAQIBHwEbAQYBDQUHAwJJAgMJAQEDBwEMAQIBLgEFAQIBPgEhAQ0BNgEYAQwBTAEPAQEBLgENAQUBGAULRQEFAwMDAQYDBwEYAQoBDAEcAQYBGwE1AR8BDgEVAQYBFQE3ARIBAgERAxYBCwUHAwJJAwEBAwgBCgEQASsBBgEcARIBGAFEAS4BAgE5ARMBGQFDARoBAQEfAwoBCQUGAwNDAQMHAQMDCgEJAQMBKAENAQMBRAEJAQQBVQEOAQkBOQEJAQkBQgEIAQEBNAEBAQMBIwUGAwE7AQkEAQQDDAERAQEBDwEMAQ0BPAEmAQMBMwEhARQBXAEoAQQBIgEXAQoBAwERAxEBC0kCAwEBAwMGAQoDFgEGAQ0BKAEjAQkBIwELATYBMQEuAREBDAEHARcBFgEYAQYDBAEGAwkFATcBBQIDBQECAw0BCwMIAQUBAQE4ASYBDQEwAQYBDgFjARoBEAFBARMBCAE+AREBDQEPAQIBBAELRQEFBAMDAQkDBAEkAQIBEAEhAQoBIwFdAQsBJgFHARIBNQFYAQYBDwEsAQcBIQEgAQIBBAEGAwUFAT8EAwMBBAEBAQEBIwEHARABDgEJAQsBRgEdAS0BEQEUAQsBRgEcAQ4BCwERAQ0BGQEEAwMBAgMEBQFBBQEHAxIBCgEJASgBCAEDAUYBEAERAVoBEwEJAVIBCQE2AUMBBQECATUBAgEXARABAQEBAQpFBQMEAQYDAwEbAQUBIQEiAQQBDgEpAQwBVAEwAQUBDAGLAQELATUBJQEGAQsBQAMXAQgDBAEHQwUBAgMFAwQBHwEKAQsBEgECARABZAERARABKAEaARgBFwESAQ0BIAESAQcBGgEFAw4BAgEBAQMBBAMCBQE3AQECAwQDBAEJAQUBFQEGAQUBJQEZARMBOwERAQ4BTwEQASgBPgECARQBKgEKARoBCwEBAQkBAQEBAQJBAgEBAQMBBAMFARMBAgEfARoBAgEWAT8BBQFyASkBAgEtAUgBCQFDAR8BAwEsASYBBAEbAQoDDgEIAwIFAjMBCQUBAwUHAQEBBwEVAQUBDQEtAQ4BFAEwAQgBFgFCAQ8BDgFvAQ4BCQEkARIBAwEyAQIDBwEEAwpDAQMEAQEBBQEFARkBBgEWAQwBDwERAT8BEAEkAREBDwEaAT4BFQEmAQkBEQEOARMBCAEFAwcBBQMBQQIDBgEIAwQBHAEDARkBHQEHAQcBOwEMATkBPwEFARgBRAEIAS8BIgECARgBHwEPARYBBQMKAQQBAgEBOQIBAQkGAQQDCQEQAQ0BIgENAQUBIgFCARMBOAEWAQcBKwE4ARUBNQEJAQMBJAEMAQUBFwEBAwQBBAEBAQM3AQcEAQIBBAMBAQUBEQEFAQsBCgEOAQwBLwEPAR0BGQEZARABGQEiARUBGAETAQUBDgEMAQwBCQEBAwQBBAMDOwEBAgEBAQEDAQEJAQcBEQEOAQMBFAESAQgBRwEUAQoBGwEiAQ4BYQEXAQgBGgETAQEBKQECAQIBCgEDAwEFAS8BCwEDBQEBAw0BBwEOARsBBAEEARwBDQERAS4BEQEPAUkBGQEEAS0BCQEHAS8BEAECASgBAgEEAQ0BAQMKBQUJAS8BAQEBBQEBAQIBAgEIAQIBDgELAQYBDQEUAQkBIwESAQ8BFAEgARABNQEWAQUBDgElAQsBBwEJAwMBDAMBAQIDATcBAQEDAQMCAQMDAQETAQYBCAEUAQcBCgExAQ0BGQEbAQsBDQE9ARYBGQENAQoBDgEUAQkBAwEBAQUBAwEBAQEBAgUBMwEBAgMFBQkBAgEBAQ0BBQEGARQBCQEDAR4BBwEOAS4BCwEJASwBCQEQASYBCgEGARcBFAEOAQ0BAgECAQYDAgEBAwE7AwEBAQEBBwMCAQMBBwENARIBBQERAS0BFAEeAR4BAwEQAUMBEAEXARgBBQELAR8BAwELAQsFBAMCBwE5AQMFAwIBBgEGAQMBBwEGAQoBGQERAQkBEwEJAQ4BDgEPARoBDAEMAQcBAgESAQoBBQECAQIBAQEGOwEFAQEBAQMBAQEBAQMBBwECARQBBAECARQBCwEGATwBBAEHASQBDQEQASIBAwELARABBgEFARMBAgEDAQQBAQEBAQIDAQECOQEFBAEBAQQBBQECAQcBBgECAQ0BFQEJAQ0BFAECAQ0BGQEKAQsBHwEFAQkBEgEDAQUBEgMGAQgBAQkBOQIBAgEDAQEBAQECAQUBBwEPAQIBBgERAQsBCgEIAQcBCwEWAQ0BDAEJAQgBBAEOAQQBAwEDAQsBAgEHAQMFAT0BAQMHAQECAQUBAgEEAQcBBwEEASIBBwELARQBBwEJASgBCQEJAQ0BBgEHARMBAgEBAQMDAgECCQE7AQMBAQMBAQEGAQcBAQEKAQgBAwEWAQ8BBwEOAQwBAQEKAQ4BAgEkAQMBAgEOAQgBAQEGAQIBAQECAQQDAQECOwEFAQEFAQEBAQEFAQEBBwEMAQUDCgEHAQoBFQEDAQMBHgEIAQkBEQEIAQEBEQEFAQMBCAECAwYBAjsCBQEDAQEDAQIDAwEBAQcBBAEDAQEBCAEDAQcBDAEGAQgBBwEEAQ4BDAEIAQcBAwEFAQQBBQECAQIDAQEBAwFDAQEBAQUDBAELAQQBBQESAQIBCQESAQIBDgENAQIBBgEOAQQBBgEIAQMBBAEGAQQBBQEEAQIBAgUBOQEFAgEBAwIBAQMEAQMBAwEHAwMBCwEGAQMBHQERAQIBCgEOAQIBDAEKAwcBBgECAQIBAQEBAQEFAgUBNQIJAwECAQEBAQEBAQMBDQECAQIBAgELAQUBDAEJAQgBAgELAQMBCQEDAQQBAwEFAQIBAkUBBQEBAQUDAwIBAwEDAQYBBwECAQQBAgEFAQgBDAECAQQBBgEDAQcBAwMBAQsDAwsBOQIDAQMBAwQBAQEBAQgBBAEHAQYBAQEBAQsBBAEJAQgBAQEBAQgBAwEEAQcFBAEBAQEBAU0BAQEDAwEBAQIBBAEDAQUBBAECAQYBAQECAQUBAgEDAQoBBQECAQEBAQEBAQMDAQkBQwIBAgEBAQMBAgEEAQEBAgEDAQUBBQEEAQMBCgMGAQcFAgMBAQEDAgECBQEDATUBDQEDAQMEAQEBAQEEAQEBAQEFAQQBBAEJAQEBAwEGAQYBAwEDAQEDAQEBAQIHAUMBAwEBAQsDAQIBAgEDAQEBAgEDAQMDAgEGAQEBAgEEAQMBAwECBQIBAQMBBQE5AQEBBQEDAQkGAQQDAQEBAQUBBwECAQIBAQEDAQIBBQEBAwEBAQMBSQEDAQEBAwEFBQEBAwQFAgEBAQIBAwMDAQcBBAEDBwEBAgMBRQEFAgMBAQIFBAEBAQIBAQEBAQIBAwMDAQIDAQEFAwMBAwMCAQEFAkMBCwIHAgEDAwEDAQEGAwIBAgEBAwMDAgECBQELAUMBBQEBAQEBAwEFAgEBAwEDAQEDAQEBAQEECwEBAUcBBQEHAQMBAwEDAgMFAQMDAQECAQEBAgECCQFPAQEBBQEFAgMCAQIDAQEDAwEBAQEBAwEFAmEBBQEDAQEBAQIBAgMBAQEBAhMBUQEDAQMCAwEBAgEBAQMBBAcBAQIDAQEBSwENAQEBAQEFAQcCAQEJAgMBAQFVAQ0BDwEBAQsBWQEPAg0BCQEDAVMBCQELAgsBBwFhAQUBeQEBAQcBCwF7AWUBGQGBAQEBAQEBBwGJAQHbAQEFAoMEAYcEARkB",
+    "c": "vwcCCQF7AocBAnEBBQJ5AwUBBQYFBfMBAwUIAwMFAW8DBQcFBQUCdQgLAWcCAwIFBgMJBQQFAWUCAwMFDAEHAw4FC2kCAwIFAgEFAwcBAQUDawQFBAEBAQEBAwMMBQQDBGEBCQwBAgMRAQwBBQEUBQwDBl8CBQ4DBQEIBRADAwEEBQsDB2cDAQYDBgEBARcDBgEFBQIDAVsBBQYDDAUaAQcDEgMCASEFHwMBWQIFDgMKAQUDDQEmAyYBCAMJARYJBFcBBQUDEAEFAwMBDAECARYBBwEBAwwBBQMCBQRbAQMYAQUDDQEFAxMBAwEGARQDBQETAwMFAlMFBQYFCgMTARIDBAE/AQIBLgERAwsBIQMZBQFRAQUFBQUBAgEEARYDAwETAQkBAwEmAQQBAQEVAQ4DDwUFTwILAgEBAQkBBgECAQoBCgEJAUADBQENAwkBIgkCUwkFCwECAS0BEwMZATABAgEQAREDHAEhAQEBEgEQAw4FCFEHBQ0BCAEKASkBAQEEAS4BDAEKAT0BAgMvAQkBAQERBRoFA0sBAwYFBAEEARABBgECAQ4BCQEOAT4BCAETAQkBAgEVARABAQEGBQQFAk0EBQYBAwEWARsBBQEXASUBBQEHAS0BAQEvARUBAgETATYBAQEiBQYFAksEBQ4BBQMRAQEBEwFIAQsBAwFhAQkBGAFZAQQBAQFnAQcDIwUYBQJFAQkFAQkDCAECARUBGQEPAQkBCwENAS8BMgEfAQkBAgELARUBDwEIBQ1NAQUGAQIDHwEBARMBZgELAREBIQEDAS4BQwEKASABFAEDASYBGwEHAQwFCwMCRwIFDQEDAwcBAgECAS4BBgECAUYBIgESAUEBFwELAVIBEAECATMBDAEHARYFCU8EAQYDBQEbAQwBEAEjAQQBHwE7ASEBDgERAQUBHAE1ARUBAgEVAQkBFQERBQYDAj8BCQYBAQMFAQ4BEQEnAQMBHgESARkBRgEtAQMBQAEQARkBSwEbAQEBEgEBAQwBDQUEAwNDAQMKAQMDCgEHAQUBJQEKAQQBTwEMARcBYQERAQoBjgEBCQEHAUYBCgEBATIBAQEBASUFCQMBOwEFAQMDAQQDDAERAQUBDAEOAQgBNgEqAQQBIgEhARQBCQErAQcBHwEXAQoBAgEqAQEBCQELBQkDAT8CAwEBAgMHAQoBAQEPAQcBCQEhAScBCAEjAQ0BLgE3ATABEgELAQgBGQETAQEBBwMMAQUJAjcBBQEDBgEDAw0BDAEBAS4BAwEDATQBLAELAS8BCQEOAWYBGgEQATwBFgELAUUBEgERAREBAgEDAQ1FAgMCAQQDAwEJAwQBCAEBARQBIwELASEBZAEHASUBSwERATEBYAEGARUBKAEGASUBEQEBAQYBBwMGRQQDBAEFAwEBJQEHAQ4BCgEJAQoBTAEdASsBDwETAScBRgEfARABDAESAQ8BHAENAwQBAgMFRwYBBAMGAQ0BCQEpAQgBAQFJAQ4BEwFRAREBCAE6AQgBMAE3AQYBBQE5ARUBEgENAQEBAQEGAwJBBQMIAQgDDAEdAQIBIwEhAQUBDgEiAQ0BTAE1AQYBDwGGAQEDAT0BKAEFAQoBLwEBAR0BCwMDAQYDAjkBBQMFBQMCASEBCwELARgBCAENAWQBDgETASUBHAESARYBDwESASYBEwEGARwBGQMOAQEBAQECAQQJATcBAQEBAQEEAwYBDAEDARcBBwEFASEBGQEZATQBDwESAUsBDwEvAUMBBAETASIBBwEIAQQDCAEEAQEBAQEDPwIDBQEEAwQBEgEBASABFwEFARkBOAEGAXABLAEBASkBSgEJAT0BGAEDASsBJAEDARwBEQEBAQ8BCQkBOQEBAQECAQMFDAEDARMBEQEDAQwBKAEIARABMAELARoBRgEWARABZgEKAQoBIgESAQUBMQEBAwkBAgMGBQE7AQEDAwIBAgEEAQYBCQEEARsBCwENAQ4BKQETASQBEgEUARkBQAESASIBCwEXAQ8BBgESAQQDBwEEAwYFATsBAwMBBQEBAQQBIQECARMBGwEGAQgBTwEIAS8BNgEEAR0BTAEJAS8BJwMSAR4BDAETAQQDCgEEAwM5AQECAwQFCQEEAw8BAwEJAR8BDwEFASUBLwESATUBEAEGATQBLQESATIBCwEFASMBEQEDARQBAQMEAQIBAwECNwEHAQECAQIBAQEBAQUBEgEIAQ4BDgEMAQ4BMAEPARsBHAEYAQ8BFQEgARIBEgEPAQMBEAEeAQ8BCgUFAQMDATsBAQIBAQEBAwEBDAEHAQsBDAEEARgBFAEIATABGAEMARgBIwEOAU8BFQEIARoBDwEBAQoBAgECAQoBAwMBAQkDAQUBKQEPBAEBAwoBBwEKARcBAwEEAR8BEAEnATABDQEPAUMBHAEFATMBBwEJASYBDwECAToBAwEFARABAgMDBQQJAS8BAQEBAwEBAQIBAgEFAQcBBwEIAQYBDgESAQcBIwEQAQkBEQEkAQ0BLwETAQEBDgEeAQgBAwEKAQEBAwELBQY1AQUBAQEBAQEDAQMBAgEEAQIBAQESAQMBBwEPAQoBCwErAQcBFwEUAQsBDAEeARYBGgEMAQoBDgEWAQkBBQEBAQUBBQEBPQEBAgMEAwIBCgEFAQEBDQECAQgBEgEIAQQBGgEGAQwBJAELAQYBKgEiAQ8BJgEIAQQBEwERAQsBCwECAQIBBQMCAQEDATsCAwEBBgMDAQYBAQEPAQ4BAgEOATABBwEcARsBBQEPAUQBDQEYARsBBQEHARsBAQEJAQoFBAMCBwE7AQECAwIBBwEJAQEBCAEFAQcBGQEcAQkBFQEHAQsBDwEUAQcBDAEKAQIBAgEYAQYBAwEBAQIDAUEBBQEDAwEFAQIBCgEFAQEBDAEJAQQBOwEDAQcBHgEQAQ0BKgEEAQkBFAEDAQEBEwEDAQMBAwEBAQEBAgMBAQI9AgECAQEBAwEGAQEBDgEIAQIBDwEPAQoBDAEIAQEBCwEYAQIBCQEaAQQBCgEKAQMBBwEMAQEBBgEIAQEDATUBCQIBAgEBAQEBAQEBAQQBBQEKAQIBBgEMAQkBCQEYAQcBCgEYAQwBDQEHAQkBAwENAQgBAgEDAQwBAQEFAQMFAT0BAQEBAQEBAwIBAQEDAQkBAgEHAQYBBQEdAQUBBwELAQoBCQEkAQQBBgEOAQUBCgEHAQIBAgEDAwIBAgMBAQEDATkBAQEDAgECAwUBCAECAQkBCgEDAREBCwEIAQ0BBwEEAQwBDQEDARABBgECAQwBGAEBAQcBAQECAQEBAwUCNwEDAQcEAQEBAQEEAQEBBAEOAQYBAgELAQYBBwEVAQIBAwEhAQUBEQERAQUBAQEKAQMBAwEIAQEDBQEGOwEFAQMBAQIBAwMBAQEBCgEDAQIBAgEHAQQBCQEHAQYBCAECAQUBDAEOAQUBBAEBAQYBBAEFAQEBAQMCAQFDAQMBAwQDBAEBAQMBBQEKAQEBCAEPAQIBCgEPAQYBCAEQAQQBBAEKAQUBAwEIAQIBBAEDAwIFAT8CAwEBAgEBAQEBCAEBAQIBBQEKAQQBBwECAQMBEAEPAQMBCAEMAQMBDAEFAwQBAwECAQcDAgcCBQE1AgMBBQEBAgEBAQEBAQEEAQ0BAgEEAQgBAwEHAQsBCAEEAQIBAwEDAQcBBgEEAQMBBAEBAQFTAgMBAQEBAwEFAQgBAgEKAQMBAwEMAQkDCAEGAQEBBQEEAwIBAUkCAwEBAQEBAwIBAQEEAQQBAgEFAQQBAQEBAQkBAwEDAQcBAQMHAQMBAwEJAQEDCAEBAQEBAgsBQQEBAQMCAQIBAgECAQIBAQEEAQIBBAEBAQMBBAEBAQUBBgEEAQIBAQMBAQEDAQEBBwFDAgECAQEBBAEDAQIBAgECAQIBBAECAQQBBAEHAwUBBgEDAwEHAQECAQEFAQMBQwEBAgEBAwMBAQEBAQQBAQEBAQYBBAEDAQMBAQEEAQUBBQEDAQEBAwEBAQEBAQECAwEDATkBCwEBAQEBCwEBAgEBAQUBAQECAQMBBQMBAQUBAQECAQEBAgEDAQIHAQMBBQE5AQEBBQEDAQkFAQUDAQUGAQIDAgEEAQIBAwEDBQEFAQsBPwEBAQkFAQIDAwUBAQEBBAECAQEBAwEHAQMBAwcBAQIDAUUBAwEFAQECBQEDAQEBAQEBAQEEAwMBAQMBAQgDAgEDAwIBAgUCQwEFAwUCBQMBAQECAQEHAgUBAQMDAQMBAQEFAU8BBQEFAQEBBQEBAQECAQMFAQEBCQEFAQEBAQFFAQEBBQEDAQEBCwMDAQECAwEBAgEBAQIBAwEBAQFXAQUBBQIDAgEBAwEBBAEBAwEBAQEBAQYBAQMCZwEDAQEDAQIBAQUBaQEBAQMBAwEBBAEBAQEBAwcBAwEBAV0BAQENAQ8BBQFfAQ8BZwEdAQkBYQELAgsBaQEFAXsBFwFlAQsBBQFlARkBcwEPAQEBkQEB4QECgwQBhwQBGQE=",
     "sd": 13.1,
     "msd": 11.7,
     "center": "market"
@@ -19871,6 +19115,14 @@
     "spread": -17.5,
     "total": 49.5
    },
+   "p": {
+    "homeML": 0.8754,
+    "awayML": 0.1246,
+    "homeSp": 0.4949,
+    "awaySp": 0.5051,
+    "over": 0.4886,
+    "under": 0.5113
+   },
    "home_abbr": "UGA",
    "away_abbr": "BYU",
    "home_conf": "SEC",
@@ -19889,14 +19141,6 @@
     "sd": 15.2,
     "msd": null,
     "center": "market"
-   },
-   "p": {
-    "homeML": 0.8754,
-    "awayML": 0.1246,
-    "homeSp": 0.4949,
-    "awaySp": 0.5051,
-    "over": 0.4886,
-    "under": 0.5113
    }
   },
   {
@@ -19920,6 +19164,14 @@
     "spread": 3.0,
     "total": 50.5
    },
+   "p": {
+    "homeML": 0.4215,
+    "awayML": 0.5785,
+    "homeSp": 0.4986,
+    "awaySp": 0.5014,
+    "over": 0.4821,
+    "under": 0.5179
+   },
    "home_abbr": "WAKE",
    "away_abbr": "TEX",
    "home_conf": "ACC",
@@ -19938,26 +19190,18 @@
     "sd": 15.2,
     "msd": null,
     "center": "market"
-   },
-   "p": {
-    "homeML": 0.4215,
-    "awayML": 0.5785,
-    "homeSp": 0.4986,
-    "awaySp": 0.5014,
-    "over": 0.4821,
-    "under": 0.5179
    }
   }
  ],
  "nfl": {
-  "odds_asof": "2026-12-25T01:06+00:00",
-  "odds_remaining": 19302
+  "odds_asof": "2026-12-25T05:42+00:00",
+  "odds_remaining": 19282
  },
  "asof": {
-  "ncaaf": "2026-12-25T01:06:11+00:00",
-  "nfl": "2026-12-25T01:06:11+00:00"
+  "ncaaf": "2026-12-25T05:42:16+00:00",
+  "nfl": "2026-12-25T05:42:16+00:00"
  },
- "lines_generated": "2026-12-25T01:06:11+00:00",
+ "lines_generated": "2026-12-25T05:42:16+00:00",
  "rankings": {
   "3": {
    "Texas": 1,
@@ -20358,14 +19602,10 @@
  },
  "alt_generated": "2026-12-24T20:35+00:00",
  "logos": {
-  "New Mexico": "https://cdn.collegefootballdata.com/logos/500/167.png",
-  "Liberty": "https://cdn.collegefootballdata.com/logos/500/2335.png",
   "Tulane": "https://cdn.collegefootballdata.com/logos/500/2655.png",
   "Wyoming": "https://cdn.collegefootballdata.com/logos/500/2751.png",
   "UNLV": "https://cdn.collegefootballdata.com/logos/500/2439.png",
   "San Diego State": "https://cdn.collegefootballdata.com/logos/500/21.png",
-  "Philadelphia Eagles": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-  "Houston Texans": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
   "Chicago Bears": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
   "Green Bay Packers": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
   "Denver Broncos": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
@@ -20438,14 +19678,10 @@
   "Texas": "https://cdn.collegefootballdata.com/logos/500/251.png"
  },
  "colors": {
-  "New Mexico": "#ba0c2f",
-  "Liberty": "#0a254e",
   "Tulane": "#006747",
   "Wyoming": "#492f24",
   "UNLV": "#cf0a2c",
   "San Diego State": "#a6192e",
-  "Philadelphia Eagles": "#004C54",
-  "Houston Texans": "#03202F",
   "Chicago Bears": "#0B162A",
   "Green Bay Packers": "#203731",
   "Denver Broncos": "#FB4F14",
@@ -20518,8 +19754,6 @@
   "Texas": "#bf5700"
  },
  "colors2": {
-  "New Mexico": "#a7a8aa",
-  "Liberty": "#b72025",
   "Tulane": "#418fde",
   "Wyoming": "#ffc425",
   "UNLV": "#cac8c8",
@@ -20566,15 +19800,15 @@
   "Texas": "#ffffff"
  },
  "nfl_diag": {
-  "status": "odds-api: 17 games, 17 with a line",
+  "status": "odds-api: 16 games, 16 with a line",
   "errors": [
    "ESPN 400"
   ],
   "source": "odds-api",
-  "parsed": 17
+  "parsed": 16
  },
  "scorecard": {
-  "games": 653,
+  "games": 654,
   "since": "2026-09-20T02:30+00:00",
   "bands": [
    {
@@ -20587,23 +19821,23 @@
    {
     "lo": 0.3,
     "hi": 0.45,
-    "n": 311,
+    "n": 312,
     "said": 0.379,
-    "hit": 0.357
+    "hit": 0.356
    },
    {
     "lo": 0.45,
     "hi": 0.55,
-    "n": 2676,
+    "n": 2680,
     "said": 0.5,
     "hit": 0.5
    },
    {
     "lo": 0.55,
     "hi": 0.7,
-    "n": 311,
+    "n": 312,
     "said": 0.621,
-    "hit": 0.643
+    "hit": 0.644
    },
    {
     "lo": 0.7,
@@ -20632,23 +19866,23 @@
     {
      "lo": 0.3,
      "hi": 0.45,
-     "n": 304,
+     "n": 305,
      "said": 0.379,
-     "hit": 0.359
+     "hit": 0.357
     },
     {
      "lo": 0.45,
      "hi": 0.55,
-     "n": 2618,
+     "n": 2622,
      "said": 0.5,
      "hit": 0.5
     },
     {
      "lo": 0.55,
      "hi": 0.7,
-     "n": 304,
+     "n": 305,
      "said": 0.621,
-     "hit": 0.641
+     "hit": 0.643
     },
     {
      "lo": 0.7,
