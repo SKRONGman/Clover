@@ -28774,5 +28774,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": "126f27c71e8130ef87de0d137e833d9b",
+  "league": "nfl",
+  "start": "2026-12-25T21:40+00:00",
+  "home": "Denver Broncos",
+  "away": "Buffalo Bills",
+  "hp": 20.0,
+  "ap": 24.0,
+  "spread": 3.0,
+  "total": 53.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3935,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6065,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 3.0,
+    "p": 0.4959,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -3.0,
+    "p": 0.5041,
+    "result": "hit"
+   },
+   "over": {
+    "line": 53.5,
+    "p": 0.487,
+    "result": "miss"
+   },
+   "under": {
+    "line": 53.5,
+    "p": 0.513,
+    "result": "hit"
+   }
+  }
  }
 ]
