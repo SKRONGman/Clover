@@ -28818,5 +28818,93 @@
     "result": "hit"
    }
   }
+ },
+ {
+  "id": 401874417,
+  "league": "ncaaf",
+  "start": "2026-12-26T17:00+00:00",
+  "home": "Northwestern",
+  "away": "Virginia",
+  "hp": 20.0,
+  "ap": 14.0,
+  "spread": -2.5,
+  "total": 42.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5696,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4304,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -2.5,
+    "p": 0.5079,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 2.5,
+    "p": 0.4921,
+    "result": "miss"
+   },
+   "over": {
+    "line": 42.5,
+    "p": 0.4816,
+    "result": "miss"
+   },
+   "under": {
+    "line": 42.5,
+    "p": 0.5184,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401874418,
+  "league": "ncaaf",
+  "start": "2026-12-26T19:00+00:00",
+  "home": "Pittsburgh",
+  "away": "James Madison",
+  "hp": 17.0,
+  "ap": 31.0,
+  "spread": 6.5,
+  "total": 50.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3354,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6646,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 6.5,
+    "p": 0.4995,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -6.5,
+    "p": 0.5004,
+    "result": "hit"
+   },
+   "over": {
+    "line": 50.5,
+    "p": 0.4809,
+    "result": "miss"
+   },
+   "under": {
+    "line": 50.5,
+    "p": 0.5191,
+    "result": "hit"
+   }
+  }
  }
 ]
