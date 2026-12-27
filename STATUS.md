@@ -37,6 +37,7 @@ Leftovers: `calibrate.py` is 24.7 KB (warned; split at its next change). `DECISI
 Danny supplied them in chat and they are in Supabase (ruling 2 of 2026-09-26): 15 bets back to 2026-09-13. Method, if it is ever needed again: Clover's chance comes from the `ratings.js` in the refresh commit nearest the placement time, scores from `results.json`, grades from `grade_leg` — never typed by hand.
 
 ## Waiting on Danny
+- **Edge finder (ruled Dec 5, 2026): build it on the `edge-finder` branch, never on `main`. No merge or push to `main` until Danny approves it in that session. This overrides the pre-approved push for that work only.** Agreed look: https://claude.ai/artifact/DfJJtVqehrjkkZPGuPmcGP (Clover Top Edges mockup). Rule written here and in `CLAUDE.md` on 2026-12-27 by the Weekly Workspace Audit.
 - **Confirm playoff seeds** (ruling 4 of 2026-12-18): seeds on playoff games, AP on every other bowl. Built that way; say so if other bowls should show the committee ranking instead.
 - **Apply the Sunday cron** in `.github/workflows/refresh.yml` (`5 10-14 * * 0`, ruling 2 of 2026-10-24). Workflow files are his; the edit is written and the YAML parses. Until it is applied the early Sunday game still gets no props.
 - **Props, two asks (2026-10-17):** (1) confirm ruling 3 of 2026-10-17 - receptions keep the normal, pass TDs go Poisson - which overrides a line in the mockup he approved; (2) say yes to adding player / market / number columns to the Supabase `picks` table so a props slip can be saved to the bet record. Until then the tab prices but does not save.

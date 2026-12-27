@@ -35,6 +35,7 @@ A personal betting tool for Danny and Jaclyn. Not a business, never will be. It 
 
 ## Pushing
 - **Pushes to this repo (SKRONGman/Clover) are pre-approved.** Commit and push to `main` yourself.
+- **Edge finder (ruled Dec 5, 2026): build it on the `edge-finder` branch, never on `main`. No merge or push to `main` until Danny approves it in that session. This overrides the pre-approved push for that work only.**
 - **Run `python ci/checks.py` before every push.** Don't push on a failure.
 - **Workflow files (`.github/workflows/`):** show Danny the full file and get his yes before it goes in. Workflows spend credits and hold the secrets.
 - **Ask first** before anything that spends (manual workflow runs that pull API credits, paid tiers), deletes outside a normal code change, or changes the Supabase schema.
