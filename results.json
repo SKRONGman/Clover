@@ -28906,5 +28906,137 @@
     "result": "hit"
    }
   }
+ },
+ {
+  "id": 401874419,
+  "league": "ncaaf",
+  "start": "2026-12-26T20:30+00:00",
+  "home": "North Carolina",
+  "away": "Illinois",
+  "hp": 14.0,
+  "ap": 35.0,
+  "spread": -8.5,
+  "total": 45.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.7198,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.2802,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": -8.5,
+    "p": 0.4984,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 8.5,
+    "p": 0.5016,
+    "result": "hit"
+   },
+   "over": {
+    "line": 45.5,
+    "p": 0.4849,
+    "result": "hit"
+   },
+   "under": {
+    "line": 45.5,
+    "p": 0.5151,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401874420,
+  "league": "ncaaf",
+  "start": "2026-12-26T22:30+00:00",
+  "home": "Central Michigan",
+  "away": "Marshall",
+  "hp": 24.0,
+  "ap": 41.0,
+  "spread": 6.5,
+  "total": 42.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.3285,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.6715,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 6.5,
+    "p": 0.4938,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -6.5,
+    "p": 0.5062,
+    "result": "hit"
+   },
+   "over": {
+    "line": 42.5,
+    "p": 0.4813,
+    "result": "hit"
+   },
+   "under": {
+    "line": 42.5,
+    "p": 0.5187,
+    "result": "miss"
+   }
+  }
+ },
+ {
+  "id": 401874422,
+  "league": "ncaaf",
+  "start": "2026-12-27T00:30+00:00",
+  "home": "UCF",
+  "away": "Minnesota",
+  "hp": 24.0,
+  "ap": 3.0,
+  "spread": -3.0,
+  "total": 41.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5716,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4284,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -3.0,
+    "p": 0.4956,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 3.0,
+    "p": 0.5044,
+    "result": "miss"
+   },
+   "over": {
+    "line": 41.5,
+    "p": 0.4753,
+    "result": "miss"
+   },
+   "under": {
+    "line": 41.5,
+    "p": 0.5248,
+    "result": "hit"
+   }
+  }
  }
 ]
