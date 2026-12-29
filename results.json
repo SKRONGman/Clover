@@ -29038,5 +29038,49 @@
     "result": "hit"
    }
   }
+ },
+ {
+  "id": 401874423,
+  "league": "ncaaf",
+  "start": "2026-12-28T19:00+00:00",
+  "home": "Virginia Tech",
+  "away": "Army",
+  "hp": 18.0,
+  "ap": 34.0,
+  "spread": 3.5,
+  "total": 43.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.4191,
+    "result": "miss"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.5809,
+    "result": "hit"
+   },
+   "homeSp": {
+    "line": 3.5,
+    "p": 0.5115,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": -3.5,
+    "p": 0.4885,
+    "result": "hit"
+   },
+   "over": {
+    "line": 43.5,
+    "p": 0.4774,
+    "result": "hit"
+   },
+   "under": {
+    "line": 43.5,
+    "p": 0.5226,
+    "result": "miss"
+   }
+  }
  }
 ]
