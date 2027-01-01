@@ -29214,5 +29214,93 @@
     "result": "hit"
    }
   }
+ },
+ {
+  "id": 401874396,
+  "league": "ncaaf",
+  "start": "2026-12-31T19:00+00:00",
+  "home": "UCLA",
+  "away": "SMU",
+  "hp": 30.0,
+  "ap": 0.0,
+  "spread": -7.5,
+  "total": 48.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.6955,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.3045,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -7.5,
+    "p": 0.4953,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 7.5,
+    "p": 0.5047,
+    "result": "miss"
+   },
+   "over": {
+    "line": 48.5,
+    "p": 0.4844,
+    "result": "miss"
+   },
+   "under": {
+    "line": 48.5,
+    "p": 0.5157,
+    "result": "hit"
+   }
+  }
+ },
+ {
+  "id": 401874430,
+  "league": "ncaaf",
+  "start": "2026-12-31T20:45+00:00",
+  "home": "Ole Miss",
+  "away": "USC",
+  "hp": 35.0,
+  "ap": 24.0,
+  "spread": -3.5,
+  "total": 66.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.5913,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.4087,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -3.5,
+    "p": 0.499,
+    "result": "hit"
+   },
+   "awaySp": {
+    "line": 3.5,
+    "p": 0.501,
+    "result": "miss"
+   },
+   "over": {
+    "line": 66.5,
+    "p": 0.4975,
+    "result": "miss"
+   },
+   "under": {
+    "line": 66.5,
+    "p": 0.5026,
+    "result": "hit"
+   }
+  }
  }
 ]
