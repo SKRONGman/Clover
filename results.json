@@ -29390,5 +29390,49 @@
     "result": "miss"
    }
   }
+ },
+ {
+  "id": 401874342,
+  "league": "ncaaf",
+  "start": "2027-01-01T21:00+00:00",
+  "home": "Georgia",
+  "away": "BYU",
+  "hp": 31.0,
+  "ap": 15.0,
+  "spread": -17.5,
+  "total": 49.5,
+  "book": "DraftKings",
+  "picks": {
+   "homeML": {
+    "line": 0,
+    "p": 0.8754,
+    "result": "hit"
+   },
+   "awayML": {
+    "line": 0,
+    "p": 0.1246,
+    "result": "miss"
+   },
+   "homeSp": {
+    "line": -17.5,
+    "p": 0.4949,
+    "result": "miss"
+   },
+   "awaySp": {
+    "line": 17.5,
+    "p": 0.5051,
+    "result": "hit"
+   },
+   "over": {
+    "line": 49.5,
+    "p": 0.4886,
+    "result": "miss"
+   },
+   "under": {
+    "line": 49.5,
+    "p": 0.5113,
+    "result": "hit"
+   }
+  }
  }
 ]
